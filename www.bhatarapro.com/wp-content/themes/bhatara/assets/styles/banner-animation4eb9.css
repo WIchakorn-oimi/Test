@@ -1,0 +1,195 @@
+/*banner animation start*/
+.heading-animation__content-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    z-index: 2;
+}
+
+section.heading-animation {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+
+section.heading-animation * {
+    font-family: "Noto Sans Thai";
+    color: rgba(26, 26, 26, 1);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24.18px;
+}
+
+.ripple {
+    position: absolute;
+    width: 100%;
+    min-height: 1486.84px;
+    overflow-x: hidden;
+}
+
+.ripple-inner,
+.ripple-outer {
+    position: absolute;
+    top: 0%;
+    left: 50%;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    animation-duration: 10s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+    animation-iteration-count: 99999;
+    border: 1px solid #57D9A3;
+    opacity: 1;
+}
+
+.ripple-inner {
+    animation-name: ripple-inner-animation;
+    box-shadow: 0px 100px 170px 0px rgba(87, 217, 163, 1);
+    width: 716.11px;
+    height: 716.11px;
+}
+
+.ripple-outer {
+    animation-name: ripple-outer-animation;
+    width: 1012.2px;
+    height: 1012.2px;
+    box-shadow: 0px 0px 250px 0px rgba(87, 217, 163, 1);
+}
+
+.heading-animation .heading-animation__button-label {
+    display: flex;
+    align-items: stretch;
+}
+
+.heading-animation .heading-animation__icon {
+    margin-left: 1em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heading-animation .heading-animation__icon {
+    background-color: rgba(87, 217, 163, 1);
+    width: 46.45px;
+}
+
+.heading-animation .heading-animation__link {
+    border-radius: 0px 44px 44px 0px;
+    overflow: hidden;
+}
+
+.heading-animation__content-container .elementor-button-link {
+    background: #fff;
+    position: relative;
+    min-width: 188.89px;
+    padding-left: unset;
+    padding-right: 45px;
+    margin-top: 1em;
+}
+
+.heading-animation__content-container .elementor-button::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 45px;
+    height: 49px;
+    background-color: var(--e-global-color-secondary);
+    background-image: url('../images/btn_arr.svg');
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-position: left center;
+    border-radius: 0px 44px 44px 0px;
+}
+
+@keyframes ripple-inner-animation {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(1.5);
+        opacity: 0;
+    }
+}
+
+@keyframes ripple-outer-animation {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(2);
+        opacity: 0;
+    }
+}
+
+section.heading-animation .heading-animation__description {
+    max-width: 618px;
+    text-align: center;
+}
+
+@media only screen and (min-width: 1366px) and (max-width: 1919px) {
+    .ripple-inner {
+        width: 740px;
+        height: 762px;
+    }
+
+    .ripple-outer {
+        width: 970px;
+        height: 1000px;
+    }
+}
+
+@media screen and (max-width: 525px) {
+    section.heading-animation .heading-animation__description {
+        max-width: 80%;
+    }
+}
+
+@media only screen and (min-width: 320px) and (max-width: 1365px) {
+    .ripple-inner {
+        width: 596.11px;
+        height: 584.11px;
+    }
+
+    .ripple-outer {
+        width: 782.2px;
+        height: 782.2px;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    section.heading-animation .heading-animation__description {
+        max-width: 480px;
+        text-align: center;
+    }
+
+    .ripple-inner{
+        width: 464.11px;
+        height: 455.11px;
+    }
+}
+
+@media screen and (max-width: 430px) {
+    .ripple-inner {
+        width: 368px;
+        height: 368px;
+    }
+
+    .ripple-outer {
+        width: 560px;
+        height: 560px;
+    }
+}
+
+@media screen and (max-width: 429px) {
+    .heading-animation__page-title {
+        text-align: center;
+    }
+
+    section.heading-animation .heading-animation__description {
+        max-width: 90%;
+    }
+}
+/*banner animation end*/

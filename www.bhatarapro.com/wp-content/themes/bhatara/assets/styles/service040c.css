@@ -1,0 +1,1041 @@
+.service-container .banner-container__swiper .swiper-slide-active .next-button,
+.service-container .banner-container__swiper .swiper-slide-active .prev-button {
+    display: none;
+}
+
+.service-container .group-3 > div > div:first-child {
+    width: 100%;
+    margin-left: unset;
+}
+
+.service-container .image {
+    margin-left: -.5em;
+}
+
+.service-container .image > div > div {
+    width: 184.79px;
+    height: 184.76px;
+}
+
+.service-container .col-right {
+    margin-left: -1.5em;
+    margin-top: -3.9em;
+    padding-right: 2.5em;
+}
+
+.service-container .help-desk {
+    width: 97%;
+    margin-right: 1.4em;
+}
+
+.service-container .help-desk .elementor-widget-image {
+    margin-left: 4.6em;
+}
+
+.service-container .help-desk .col-right {
+    margin-top: -.9em;
+    margin-left: 1.3em;
+    padding-left: 2em;
+}
+
+.service-container .help-desk .col-right p {
+    margin-top: -1em;
+}
+
+.service-container .implement .image {
+    margin-left: 2.5em;
+}
+
+.service-container .implement .col-right {
+    padding: unset;
+    margin-left: 3.7em;
+    margin-top: -3.8em;
+}
+
+.service-container .implement .col-right p {
+    margin-top: -1em;
+    padding-right: 5em;
+}
+
+.service-container h1 {
+    margin-top: 3.1em;
+}
+
+.service-container .group-2 > div,
+.service-container .group-3 > div {
+    position: relative;
+}
+
+.service-container .group-3 > div::after,
+.service-container .group-2 > div::after {
+    content: '';
+    position: absolute;
+    background-image: url(../images/ellipse-59.svg);
+    background-repeat: no-repeat;
+    width: 504.4px;
+    height: 504.4px;
+    z-index: -1;
+    background-size: 100% 100%;
+}
+
+.service-container .group-2 > div::after {
+    right: -100px;
+    top: 40%;
+    transform: translateY(-50%);
+}
+
+.service-container .group-3 > div::after {
+    left: -140px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.service-container .implement .col-right {
+    padding: unset;
+    margin-left: 4em;
+    margin-top: -2.6em;
+}
+
+.service-container .group-1 > div > div:first-child {
+    margin-left: .15em;
+    width: 44%;
+    min-height: 374px;
+}
+
+.service-container .group-2 > div > div:last-child {
+    margin-right: 3.1em;
+}
+
+.service-container .banner-container .swiper-slide {
+    margin-left: unset;
+}
+
+.service-container > div:nth-child(2) {
+    margin-top: 22.8em;
+}
+
+.service-container > div:nth-child(2) > div:last-child {
+    margin-top: -.6em;
+    width: 39%;
+}
+
+.service-container .banner-container {
+    margin-top: .67em;
+}
+
+.service-container .group-2 .group-content {
+    margin-top: -1.5em;
+}
+
+.service-container {
+    padding-bottom: 8em !important;
+}
+
+.service-container .group-content p {
+    margin-bottom: unset;
+    padding: 1em 1em 0em 2.3em;
+}
+
+.service-container .group-content {
+    margin-top: -3.1em;
+}
+
+.service-container .group-2 .group-content p {
+    padding: 0em 1em 0em .3em;
+}
+
+.service-container .banner-container .swiper-slide-active .prev-button,
+.service-container .banner-container .swiper-slide-active .next-button {
+    display: none;
+}
+
+.service-container .group-2 .group-content > div {
+    margin: 1em 0em 0em 1em;
+}
+/*.service-container .banner-container .swiper-slide-active .prev-button {*/
+/*    display: none;*/
+/*}*/
+
+@media screen and (min-width: 1921px),
+(min-width: 1367px) and (max-width: 1919px) {
+    .service-container .group-1,
+    .service-container .group-2,
+    .service-container .group-3 {
+        padding: unset;
+    }
+
+    .service-container .group-1 > div,
+    .service-container .group-2 > div,
+    .service-container .group-3 > div {
+        width: 100%;
+    }
+
+    .service-container .group-1 > div > div,
+    .service-container .group-2 > div > div,
+    .service-container .group-3 > div > div {
+        width: 50% !important;
+        --width: 50% !important;
+        --content-width: 100% !important;
+    }
+
+    .service-container .group-1 > div > div:first-child,
+    .service-container .group-2 > div > div:first-child,
+    .service-container .group-3 > div > div:first-child {
+        margin-right: 1em;
+    }
+
+    .service-container .col-right {
+        margin-top: unset !important;
+    }
+}
+
+@media screen and (max-width: 1365px) and (min-width: 769px) {
+    .service-container .group-2 > div::after {
+        right: -5%;
+    }
+
+    .service-container .page-content {
+        width: 90%;
+    }
+
+    .service-container .group-1 > div,
+    .service-container .group-2 > div,
+    .service-container .group-3 > div {
+        width: 100%;
+    }
+
+    .service-container .group-1 > div > div,
+    .service-container .group-2 > div > div,
+    .service-container .group-3 > div > div {
+        width: 50% !important;
+    }
+}
+@media screen and (min-width: 2560px) {
+    .service-container h1 {
+        margin-top: 2.1em;
+    }
+}
+
+@media screen and (max-width: 1440px) and (min-width: 1365px) {
+
+    .service-container .page-content {
+        width: 80%;
+    }
+
+    .service-container .group-1,
+    .service-container .group-2,
+    .service-container .group-3 {
+        --content-width: 100% !important;
+        padding-left: unset;
+        padding-right: unset;
+    }
+
+    .service-container .group-3 {
+        --margin-left: unset !important;
+        --margin-right: unset !important;
+    }
+    .service-container .group-3 > div > div {
+        margin-left: unset;
+        margin-right: unset;
+    }
+
+    .service-container .group-2 > div > div:last-child {
+        margin-right: unset;
+    }
+
+    .service-container .group-3 > div > div {
+        height: 20em;
+    }
+
+    .service-container .group-3 > div > div .col-right {
+        margin-top: unset;
+    }
+}
+
+@media screen and (max-width: 1366px) {
+
+    .service-container h1 {
+        margin-top: 3.78em;
+    }
+
+    .service-container .page-content {
+        width: 70%;
+    }
+
+    /*.service-container .page-content > .group-1 .image-box {*/
+    /*    margin-left: 1em;*/
+    /*}*/
+
+    .service-container .page-content > .group-1 .group-content {
+        margin-left: -.2em;
+    }
+
+    .service-container .page-content > .group-2 .group-content > div {
+        padding: 2em 2em 0em 1.4em;
+    }
+
+    .service-container .page-content > .group-2 .image-box {
+        margin-left: -2.2em;
+        margin-right: .2em;
+    }
+
+    .service-container .page-content > .group-3 {
+        width: 100%;
+    }
+
+    /*.service-container .page-content > .group-3 .implement {*/
+    /*    margin-left: -1em;*/
+    /*}*/
+
+    .service-container .page-content > .group-3 .implement {
+        margin-left: -.4em;
+    }
+
+    .service-container .page-content > .group-3 .help-desk {
+        margin-right: .3em !important;
+        margin-left: -.1em;
+    }
+
+    .service-container .page-content > .group-3 .help-desk,
+    .service-container .page-content > .group-3 .implement {
+        min-height: 19.2em !important;
+        height: 19.2em;
+    }
+
+    .service-container .implement .col-right p {
+        padding-right: 1.3em;
+    }
+
+    .service-container .group-3 .implement > div:last-child {
+        padding-left: 1.45em !important
+    }
+
+    .service-container .group-3 > div > div.help-desk .col-right {
+        margin-left: 1.5em;
+        margin-top: 1.2em;
+    }
+
+    .service-container .group-3 > div > div.help-desk .col-right .elementor-widget-text-editor {
+        margin-top: 0.1em;
+    }
+
+    .service-container .implement .image {
+        margin-left: 2em;
+        margin-top: -3em;
+    }
+
+    .service-container .implement .col-right {
+        margin: unset;
+        padding: unset;
+        margin-top: 1.9em;
+    }
+
+    .service-container .implement .image {
+        margin-left: 2em;
+        margin-top: -.5em;
+    }
+
+    .service-container .implement .col-right p {
+        margin-top: -1.3em;
+        padding-right: 1.5em;
+    }
+
+    .service-container .implement {
+        height: 19.5em;
+    }
+
+    .service-container .help-desk .elementor-widget-image {
+        margin-left: 4em;
+    }
+
+    .service-container .help-desk .col-right {
+        margin-top: 2em;
+        margin-left: 1.7em;
+        padding-left: 1em;
+        padding-right: 1em;
+    }
+
+    .service-container .help-desk .col-right p {
+        margin-top: -1.4em;
+    }
+
+    .service-container .group-3 {
+        width: 72%;
+    }
+
+    .service-container .group-3 > div {
+        margin: unset;
+    }
+
+    .service-container .group-3 .implement > div:first-child {
+        width: 40% !important;
+    }
+
+    .service-container .group-3 .implement > div:last-child {
+        width: 60% !important;
+        margin-top: 1.2em;
+        padding-left: 1.6em;
+        padding-right: 2em;
+    }
+
+    .service-container .group-3 .implement > div:first-child > div > div {
+        margin-left: 2em;
+        margin-top: .6em;
+    }
+
+    .service-container .help-desk {
+        margin-right: 1em !important;
+    }
+
+    .service-container .group-3 {
+        --content-width: 100% !important;
+    }
+
+    .service-container .group-3 .implement .image {
+        margin-left: unset;
+    }
+
+    .service-container .page-content {
+        margin-top: -3em;
+    }
+
+    .service-container .group-1 > div > div:first-child {
+         margin-left: 16px;
+    }
+
+    .service-container > div:nth-child(2) {
+        margin-top: 19.9em;
+    }
+
+    .service-container > div:nth-child(2) > div:last-child {
+        width: 60%;
+    }
+
+    .service-container .banner-container {
+        margin-top: 0em;
+    }
+
+    .service-container .group-1 .group-content  > div {
+        padding: 1em 1em 0em 1.3em;
+    }
+
+    .service-container .group-content p {
+        margin-bottom: unset;
+        padding: 6em 1em 0em 1.9em;
+    }
+
+    .service-container .group-2 .group-content p {
+        padding: .5em 1em 0em 0em;
+    }
+
+    .service-container {
+        padding-bottom: 3.75em !important;
+    }
+
+    .service-container .group-1 > div > div:first-child {
+        width: 47%;
+        min-height: 307px;
+    }
+}
+
+@media screen and (max-width: 1360px) and (min-width: 769px) {
+    .service-container h1 {
+        margin-top: 2.6em;
+    }
+
+    .service-container .page-content {
+        width: 90%;
+    }
+
+    .service-container .group-1,
+    .service-container .group-2,
+    .service-container .group-3 {
+        --content-width: 100% !important;
+        padding-left: unset;
+        padding-right: unset;
+    }
+
+    .service-container .group-3 {
+        width: 100%;
+    }
+
+    .service-container .group-3 {
+        --margin-left: unset !important;
+        --margin-right: unset !important;
+    }
+
+    .service-container .group-3 > div > div {
+        margin-left: unset;
+        margin-right: unset !important;
+    }
+
+    .service-container .group-3 .implement > div:first-child > div > div {
+        margin-left: 1em;
+    }
+
+    .service-container .help-desk .elementor-widget-image {
+        margin-left: 3em;
+    }
+
+    .service-container .image > div > div {
+        width: 125px !important;
+        height: 130px !important;
+    }
+
+    .service-container .group-3 .image img {
+        width: 100% !important;
+        height: 100% !important;
+    }
+
+    .service-container .group-3 .col-right {
+        padding: 0 1em !important;
+        margin-left: unset;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .service-container .group-3 > div::after,
+    .service-container .group-2 > div::after {
+        width: 100%;
+    }
+
+    .service-container .group-2 > div::after {
+        right: unset;
+    }
+
+    .service-container .group-3 > div::after {
+        left: unset;
+        top: 31%;
+        transform: unset;
+    }
+
+    .service-container .page-content {
+        width: 100%;
+    }
+
+    .service-container h1 {
+        margin-top: .8em;
+    }
+
+    .service-container .page-content > .group-1 .image-box,
+    .service-container .page-content > .group-2 .image-box{
+        margin: unset;
+    }
+
+    .service-container .page-content > .group-2 .group-content > div {
+        padding: unset;
+        margin-left: unset;
+        margin-right: unset;
+    }
+
+    .service-container .page-content > .group-3 .help-desk,
+    .service-container .page-content > .group-3 .implement {
+        min-height: 26.8em !important;
+        margin: unset;
+    }
+
+    .service-container .group-3 .implement > div:first-child > div > div {
+        margin: unset;
+    }
+
+    .service-container .group-2 > div {
+        margin-top: 3.5em;
+    }
+
+    .service-container .group-2 > div .image-box {
+        min-height: 240px;
+        height: 240px;
+    }
+
+    .service-container .group-2 > div .group-content {
+        width: 100%;
+    }
+
+    .service-container .group-2 > div .group-content > div {
+        padding: unset;
+    }
+
+    .service-container .implement .col-right {
+        margin: unset;
+        padding: unset;
+        margin-top: unset;
+    }
+
+    .service-container .implement {
+         height: unset;
+    }
+
+    .service-container  .group-1 .group-content {
+        margin-top: 0.9em;
+    }
+
+    .service-container  .group-2 {
+        margin-top: -2.7em;
+    }
+
+    .service-container  .group-2 .group-content {
+        margin-top: 0.75em;
+    }
+
+    .service-container .group-3 {
+        margin-top: 2.48em;
+    }
+
+    .service-container .group-3 .image {
+        margin-top: 2.85em;
+    }
+
+    .service-container .group-3 .implement .elementor-widget-image {
+        margin-left: -.2em;
+        display: flex;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .service-container .group-3 .implement .col-right > div:first-child {
+        margin-top: 1em;
+    }
+
+    .service-container .group-3 .implement .col-right > div:last-child {
+        margin-top: .1em;
+    }
+
+    .service-container .implement .col-right p {
+        padding-right: unset;
+    }
+
+    .service-container .help-desk {
+        width: 100%;
+        margin-right: unset;
+    }
+
+    .service-container .help-desk .col-right {
+        margin-top: -.5em;
+        margin-left: 0.7em;
+        padding-left: 1em;
+        padding-right: 1em;
+    }
+
+    .service-container .help-desk .col-right p {
+        padding-right: 1.5em;
+    }
+
+    .service-container .group-3 {
+        width: 100%;
+    }
+
+    .service-container .group-3 .implement > div:first-child {
+        width: 100% !important;
+        margin-top: 1.5em;
+    }
+
+    .service-container .page-content > .group-3 .help-desk {
+        margin-top: 1.7em;
+    }
+
+    .service-container .page-content > .group-3 .help-desk > div {
+        display: flex;
+        justify-content: center;
+    }
+
+    .service-container .page-content > .group-3 .help-desk > div .image > div {
+        margin: unset;
+        margin-top: -1em;
+        margin-left: 2em;
+    }
+
+    .service-container .group-3 > div > div.help-desk .col-right p,
+    .service-container .group-3 > div > div.help-desk .col-right .elementor-widget-text-editor {
+        margin: unset;
+        padding: unset;
+    }
+
+    .service-container .group-3 > div > div.help-desk .col-right .elementor-widget-text-editor {
+        margin-left: -0.1em;
+        margin-top: -1.4em;
+        padding-right: 3em;
+    }
+
+    .service-container .group-3 > div > div.help-desk .col-right {
+        margin: unset;
+        margin-top: .7em;
+        padding: 0 1.7em;
+    }
+
+    .service-container .group-3 .implement .col-right {
+        width: 100%;
+    }
+
+    .service-container .group-3 .implement > div:last-child {
+        width: 100% !important;
+    }
+
+    .service-container .group-3 .implement > div:last-child {
+        width: 100% !important;
+        padding-left: 0em;
+        margin-top: 0em;
+    }
+
+    .service-container .page-content > .group-3 .help-desk {
+        height: unset;
+        padding-bottom: 1.5em;
+    }
+
+    .service-container .page-content {
+        margin-top: -1.5em;
+    }
+
+    .service-container .banner-container .swiper-pagination {
+        display: none;
+    }
+
+    .service-container .group-content p,
+    .service-container .group-2 .group-content p {
+        margin-bottom: unset;
+        padding: 0em 1em 2em 1.3em;
+    }
+
+    .service-container .group-3 {
+        margin-top: unset !important;
+    }
+
+    .service-container {
+        padding-bottom: 5.5em !important;
+    }
+
+    .service-container > div:nth-child(2) > div:last-child {
+        margin-top: -1em;
+    }
+
+    .service-container > div:nth-child(2) > div:nth-child(2) {
+        margin-bottom: unset;
+    }
+
+    .service-container > div:nth-child(2) > div:last-child {
+        width: 74%;
+    }
+
+    /*.banner-container {*/
+    /*    height: 25em;*/
+    /*}*/
+
+    .service-container .banner-container .swiper-pagination {
+        display: none;
+    }
+
+    .service-container .group-2 > div::after {
+        top: 20%;
+    }
+}
+
+@media screen and (max-width: 768px) and (min-width: 431px) {
+    .service-container h1 {
+        margin-top: 2.8em;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 768px) {
+    .banner-container {
+        height: 18em;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .service-container .heading-animation  {
+        padding: 7.4em 0;
+    }
+
+    .service-container > div:nth-child(2) {
+        margin-top: 5.9em;
+    }
+
+    .service-container .banner-container {
+        margin-top: 0em;
+    }
+
+    .service-container .group-content p, .service-container .group-2 .group-content p {
+        margin-bottom: unset;
+        padding: unset;
+    }
+
+    .service-container .group-2 {
+        margin-bottom: 1.9em;
+    }
+
+    .service-container {
+        padding-bottom: 5.9em !important;
+    }
+
+    .service-container .group-3 .implement .col-right > div:first-child {
+        margin-top: 1em;
+    }
+
+    .service-container .group-3 .implement .col-right > div:last-child {
+        margin-top: 0em;
+    }
+
+    .service-container .page-content > .group-3 .help-desk,
+    .service-container .page-content > .group-3 .implement {
+        min-height: 26.5em !important;
+        margin: unset;
+    }
+
+    .service-container .page-content > .group-3 .help-desk {
+        margin-right: unset !important;
+        margin-top: 1.8em;
+    }
+}
+
+@media screen and (max-width: 375px) {
+
+    .service-container .group-3 .implement > div:last-child {
+        padding: unset !important;
+    }
+
+    .service-container .page-content {
+        padding: 0 1em;
+    }
+
+    .service-container .page-content .col-right {
+        padding: unset !important;
+    }
+
+    .service-container .group-3 .implement .col-right > div,
+    .service-container .group-3 .help-desk .col-right > div:last-child {
+        padding: 0 1.9em;
+    }
+
+    .service-container .group-3 .help-desk .col-right {
+        margin-left: unset;
+    }
+
+    .service-container .help-desk .col-right p {
+        padding-right: unset;
+    }
+
+    .service-container .help-desk > div {
+        justify-content: center !important;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    .service-container .group-3 .implement .col-right > div:last-child,
+    .service-container .group-3 .help-desk .col-right > div:last-child,
+    .service-container .group-3 .implement .col-right > div:first-child {
+        padding: 0 1em;
+    }
+
+    .service-container .group-3 > div > div.help-desk .col-right .elementor-widget-text-editor {
+        padding-right: unset;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 768px) {
+    .service-container .service-slider-container,
+    .service-container .page-content .group-2 > div{
+        margin-top: unset;
+    }
+
+    .service-container .page-content {
+        width: 90%;
+    }
+
+    .service-container .page-content > div {
+        --content-width: 100% !important;
+    }
+
+    .service-container .page-content .group-1,
+    .service-container .page-content .group-2,
+    .service-container .page-content .group-2 {
+        padding: unset;
+        margin: unset;
+    }
+
+    .service-container .page-content .group-1 > div {
+        flex-direction: column;
+    }
+
+    .service-container .page-content .group-1 > div > div,
+    .service-container .page-content .group-2 > div > div{
+        width: 100%;
+    }
+
+    .service-container .page-content .group-2 > div {
+        flex-direction: column-reverse;
+    }
+
+    .service-container .page-content > .group-1 .group-content > div {
+        padding-top: unset;
+    }
+
+    .service-container .page-content > .group-1 > div > div:first-child,
+    .service-container .page-content > .group-2 > div > div:last-child {
+        height: 20em;
+        max-height: unset;
+        min-height: unset;
+    }
+
+    .service-container .group-3 > div {
+        flex-direction: column !important;
+    }
+
+    .service-container .page-content > .group-3 .help-desk,
+    .service-container .page-content > .group-3 .implement {
+        min-height: unset !important;
+        height: auto !important;
+        padding: 2em 0;
+    }
+
+    .service-container .group-3 .implement > div,
+    .service-container .group-3 .help-desk > div,
+    .service-container .page-content > .group-3 .help-desk > div .image > div,
+    .service-container .page-content > .group-3 .implement > div .image > div,
+    .service-container .page-content > .group-3 .help-desk .image{
+        margin: unset;
+    }
+
+    .service-container .group-3 .implement > div:first-child {
+        width: 50% !important;
+        margin-top: unset;
+    }
+
+    .service-container .group-3 .implement > div:first-child > div{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+    }
+
+    .service-container .image > div > div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .service-container .group-3 .help-desk > div > div:first-child > div {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+@media screen and (min-width: 1441px) and (max-width: 1800px) {
+    .service-container .group-2 > div > div:last-child {
+        margin: unset;
+    }
+
+    .service-container .group-1 > div > div:last-child {
+        padding-right: unset;
+    }
+
+    .service-container .group-1,
+    .service-container .group-2,
+    .service-container .group-3 {
+        margin-left: unset;
+        --content-width: 80% !important;
+    }
+
+    .service-container .group-3 > div > div {
+        margin-right: unset;
+    }
+}
+
+@media screen and (min-width: 769px) and (max-width: 960px) {
+    .service-container .page-content > .group-3 .help-desk,
+    .service-container .page-content > .group-3 .implement {
+        height: auto;
+    }
+
+    .service-container .page-content > .group-3 .help-desk > div,
+    .service-container .page-content > .group-3 .implement{
+        flex-direction: column;
+        padding: 1.5em 1em;
+    }
+
+    .service-container .help-desk .elementor-widget-image {
+        margin-left: unset;
+    }
+
+    .service-container .page-content > .group-3 .implement  > div {
+        width: 100% !important;
+    }
+
+    .service-container .page-content > .group-3 {
+        margin-top: 3.45em;
+    }
+
+    .service-container .group-3 .implement > div:first-child {
+        width: 100% !important;
+        margin-top: 2.25em;
+    }
+
+    .service-container .group-3 .implement > div:last-child {
+        padding-left: 1.55em !important;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .service-container .group-1 > div > div:first-child {
+        width: 100%;
+        min-height: 243px;
+    }
+}
+
+@media screen and (max-width: 430px) {
+    .service-container .page-content {
+        margin-top: -1.8em;
+        width: 96%;
+    }
+
+    .service-container .page-content > .group-1 .group-content {
+        margin-left: -0.2em;
+        margin-top: 1.7em;
+    }
+
+    .service-container .group-2 > div {
+        margin-top: 4.5em;
+    }
+
+    .service-container .group-2 > div .group-content {
+        margin-top: 0.8em;
+    }
+
+    .service-container .group-3 {
+        margin-top: 3.48em;
+    }
+
+    .service-container .group-3 .implement > div:first-child {
+        width: 100% !important;
+        margin-top: 1.9em;
+    }
+
+    .service-container .group-3 .implement > div:last-child {
+        padding-left: 1.55em !important;
+    }
+
+    .service-container .page-content > .group-3 {
+        margin-top: 1.4em;
+    }
+
+    .service-container .group-3 > div > div.help-desk .col-right {
+        margin-top: .6em;
+    }
+
+    .service-container .group-3 > div > div.help-desk .col-right .elementor-widget-text-editor {
+        padding-right: 2em;
+    }
+}
+
+@media screen and (max-width: 429px) {
+    .service-container .group-3 .implement > div:last-child {
+        padding-left: unset !important;
+    }
+
+    .service-container .page-content > .group-3 .implement {
+        height: unset;
+    }
+}

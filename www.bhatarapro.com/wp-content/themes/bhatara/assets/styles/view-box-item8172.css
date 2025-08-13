@@ -1,0 +1,42 @@
+.view-item-container .view-item-container__icon-img {
+    width: 138px;
+    height: 136px;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.view-item-container .view-item-container__group {
+    background-color: rgba(255, 255, 255, 1);
+    box-shadow: 5px 5px 20px 0px rgba(0, 0, 0, 0.1);
+    position: relative;
+    border-radius: 20px;
+    z-index: 2;
+}
+
+.view-item-container .view-item-container__icon-img {
+    position: absolute;
+    top: -61px;
+    left: -63px;
+    z-index: 1;
+    border-radius: 20px;
+    overflow: hidden;
+
+}
+
+.view-item-container .view-item-container__box {
+    z-index: 2;
+}
+
+.view-item-container::before {
+    content: '';
+    background-image: url('../images/ellipse-59.svg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 269.39px;
+    min-height: 269.39px;
+    display: block;
+    position: absolute;
+    left: -80px;
+    top: -80px;
+    z-index: -1;
+}

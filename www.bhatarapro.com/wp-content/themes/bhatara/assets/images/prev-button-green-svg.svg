@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 53 53" width="53" height="53">
+	<title>prev-button-svg</title>
+	<defs>
+		<image  width="53" height="53" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADUAAAA1CAMAAADWOFNCAAAAAXNSR0IB2cksfwAAAHVQTFRFAAAAV9mjb9+wa96uguO7+v784vjvguO6////ue/Zf+K5+P77wfHdWNmje+G3vPDbeOC19/379f36uO/Yad2t+f789v366/v0/f/+WdmkfeG4/v//mOjGsO3Uat2toerLnOnJpevOmujHp+vP5/nylOfFieS+X/7duwAAACd0Uk5TAP//////////////////////////////////////////////////WYQoUgAAAMpJREFUeJy91tsOgjAQBFBWRVdRwfsFVBT0/z9RHg0ypTtNmPfTpG2yO1EEIq6YQbfqJ3/Ki7SVLxIKCWN+lAUJhYRCQcqIhEIByox4ZUe0IlCPGo0JNYmndjWLdW5Wi0SXK6AgWieaAoRVttEUnohUttUdREjtD3o8oZwvQF1zxYFKilxvdxDHaxSqD+u9mpQO5vjlhpV2JU/Vl11JpTWh5P1BasgJQKoh5yE757mdQipyV3J7mewAZN8wsfAeRXY2b9dWfrBDecAvaIsTTSRLXlsAAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Layer" href="#img1" x="0" y="0"/>
+</svg>

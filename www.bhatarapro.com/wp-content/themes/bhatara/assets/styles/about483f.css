@@ -1,0 +1,206 @@
+.about-us-container {
+    overflow-x: hidden !important;
+}
+
+.about-us-banner-animation .heading-animation__content-container h1 {
+    margin-top: 3.1em;
+}
+
+.about-us-page-description {
+    margin-top: 22.5em !important;
+}
+
+.about-us-page-description .elementor-widget-text-editor p {
+    margin-top: unset;
+}
+
+.about-us-slider {
+    margin-top: 1.9em;
+}
+
+.about-us-container .we-complete-your-art__heading .strong-art {
+    color: rgba(255, 72, 149, 1);
+    font-family: "ADLaM Display";
+    font-weight: 400;
+    font-size: 65px;
+    line-height: 65px;
+    margin-left: .1em;
+    position: relative;
+}
+
+.about-us-container .we-complete-your-art  .we-complete-your-art__heading {
+    position: relative;
+}
+
+.about-us-container .we-complete-container__content {
+    background-image: url("../images/group_959.svg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    margin-top: 1.85em;
+    margin-left: -.5em;
+}
+
+.about-us-container .we-complete-container__content .we-complete-your-art__heading .strong-art::before {
+    content: '';
+    background-image: url(../images/line_235.svg);
+    background-repeat: no-repeat;
+    position: absolute;
+    width: 254px;
+    height: 7px;
+    top: 55px;
+    left: 8px;
+    z-index: -1;
+}
+
+.about-us-container .we-complete-container__content .we-complete-your-art__heading {
+    margin-top: 1.68em;
+}
+
+.about-us-container .we-complete-container__content .we-complete-your-art__heading h3 {
+    margin-bottom: -0.35em;
+}
+
+.about-us-container .view {
+    margin-top: 7.7em;
+    margin-bottom: 4.6em;
+}
+
+.about-us-container .view .e-con-inner > div:first-child {
+    margin-left: 5.1em
+}
+
+.about-us-container .view .e-con-inner > div:last-child {
+    margin-left: 3.8em;
+    margin-top: 3.35em;
+}
+
+.about-us-container .view-item-container .view-item-container__box h3 {
+    font-family: 'Noto Sans Thai';
+    font-weight: 600;
+    font-size: 35px;
+    line-height: 46.5px;
+    color: rgba(0, 0, 0, 1);
+    margin-bottom: .75em;
+    margin-top: 1em;
+}
+
+.about-us-container .view-item-container .view-item-container__box h4 {
+    font-family: 'Noto Sans Thai';
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 24px;
+    color: rgba(0, 0, 0, 1);
+    margin-bottom: unset;
+}
+
+.about-us-container .view-item-container .view-item-container__box p {
+    font-family: 'Noto Sans Thai';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+    color: rgba(115, 115, 115, 1);
+    margin-top: .85em;
+}
+
+.about-us-container .view .e-con-inner > div:last-child p {
+    line-height: 26px;
+}
+
+.about-us-container .strong {
+    background: linear-gradient(180deg, #FAFAFA 0%, rgba(250, 250, 250, 0) 100%);
+}
+
+.about-us-container .strong-art {
+    margin-top: unset;
+    display: inline-block;
+}
+
+.about-us-container .strong {
+    padding-top: 3.9em;
+}
+
+.about-us-container .strong p {
+    margin-top: .1em;
+}
+
+.about-us-container .strong .text p {
+    margin-top: .6em;
+}
+
+.about-us-container .strong .text {
+    margin-top: 1.9em;
+}
+
+.about-us-container .reward {
+    background: linear-gradient(135deg, rgba(0, 195, 185, 0.4) -25.9%, rgba(43, 236, 161, 0.207854) 1.37%, rgba(255, 255, 255, 0) 30.65%);
+}
+
+.about-us-container .banner-container .swiper-slide-active {
+    -webkit-box-reflect: below 0px -webkit-gradient(linear, left top, left bottom, from(transparent), color-stop(80%, transparent), to(rgba(255, 255, 255, 0.15)));
+    box-shadow: -45px 0 100px -5px rgba(255, 255, 255, 1), 45px 0 95px -5px rgba(255, 255, 255, 1);
+}
+
+
+.about-us-container .footer-banner::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.536) 0%, rgba(0, 0, 0, 0.549054) 49.07%, rgba(0, 0, 0, 0.439941) 83.35%, rgba(0, 0, 0, 0.335) 100%);
+}
+
+.about-us-container .footer-banner {
+    margin-top: 3.7em;
+}
+
+.about-us-container .footer-banner .elementor-widget-text-editor p {
+    margin-top: -0.4em;
+    margin-bottom: 0.7em;
+}
+
+.about-us-container .strong .microsoft strong {
+    display: inline-block;
+    margin-top: unset;
+}
+
+.about-us-container .banner-container {
+    margin-top: -.6em;
+}
+
+.about-us-container .view > div > div:first-child .view-item-container .view-item-container__box {
+    padding-bottom: 14px;
+}
+
+.about-us-container .view > div > div:first-child .view-item-container .view-item-container__box,
+.about-us-container .view > div > div:last-child .view-item-container .view-item-container__box{
+    box-shadow: -80px -20px 210px -30px rgba(87, 217, 163, .5);
+}
+
+.about-us-container .view > div > div:last-child .view-item-container .view-item-container__box {
+    padding-bottom: 2px;
+}
+
+.about-us-container .reward {
+    margin-top: 0.6em;
+}
+
+.about-us-container .strong h2::after {
+    content: '';
+    background-image: url("../images/line_235.svg");
+    background-repeat: no-repeat;
+    width: 45%;
+    height: 47px;
+    display: flex;
+    position: absolute;
+    left: 0;
+    bottom: -66%;
+    z-index: -1;
+}
+
+.about-us-container .strong h2 {
+    display: inline-block;
+    position: relative;
+    z-index: 1;
+}

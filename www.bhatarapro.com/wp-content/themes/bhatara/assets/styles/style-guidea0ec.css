@@ -1,0 +1,284 @@
+.elementor-widget-button .elementor-button {
+    position: relative;
+    padding: 12px 68px 9px 18px;
+}
+
+.elementor-widget-heading .elementor-widget-container h2 {
+    padding: 0;
+    border-radius: 0;
+}
+
+.elementor-widget-heading .elementor-widget-container h2:hover {
+    background: none;
+}
+
+.elementor-button-info .elementor-button-wrapper .elementor-button:before {
+    content: none;
+}
+
+.elementor-widget-button .elementor-button:before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 45px;
+    height: 45px;
+    background-color: var( --e-global-color-secondary );
+	background-image: url('../images/btn_arr.svg');
+	background-repeat: no-repeat;
+	background-size: auto;
+	background-position: left center;
+    border-radius: 0px 44px 44px 0px;
+}
+
+.elementor-element.elementor-button-info .elementor-button-wrapper .elementor-button {
+	background-color: transparent;
+    box-shadow: none;
+    padding: 0;
+    color: var(--e-global-color-secondary);
+    font-size: var(--e-global-typography-fb1cb67-font-size);
+    font-weight: var(--e-global-typography-fb1cb67-font-weight);
+    line-height: var(--e-global-typography-fb1cb67-line-height);
+	outline: none;
+}
+
+.elementor-button-info .elementor-button-wrapper .elementor-button:hover {
+    text-decoration: underline;
+}
+
+.forminator-ui .forminator-field input,
+.forminator-ui .forminator-field input:focus,
+.forminator-ui .forminator-field textarea,
+.forminator-ui .forminator-field textarea:focus {
+    background-color: #fff;
+    border: none;
+    box-shadow: 5px 5px 20px 0px rgba(0, 0, 0, 0.25);
+    border-radius: 44px;
+    padding: 11.5px 37px;
+    line-height: 27px;
+	outline: none;
+	font-size: 18px;
+    line-height: 30px;
+	border: 1px solid transparent;
+}
+
+.forminator-ui .forminator-field textarea,
+.forminator-ui .forminator-field textarea:focus {
+    border-radius: 30px;
+    padding: 24px 37px;
+}
+
+.forminator-field.forminator-has_error input {
+    border: 1px solid #E95725;
+}
+
+.forminator-ui button {
+    padding: 12px 68px 9px 18px;
+    border: none;
+	position: relative;
+	outline: none;
+}
+
+.forminator-ui button:before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 45px;
+    height: 45px;
+    background-color: var(--e-global-color-secondary);
+    background-image: url('../images/btn_arr.svg');
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-position: left center;
+    border-radius: 0px 44px 44px 0px;
+}
+
+.forminator-ui button:focus {
+    outline: none;
+}
+
+.forminator-ui label {
+    font-family: 'Noto Sans Thai';
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 26px;
+    margin-bottom: 7px;
+}
+
+.forminator-ui .forminator-error-message,
+.forminator-ui .forminator-response-message {
+    font-size: 14px;
+    line-height: 24px;
+    color: #C90000;
+    padding-left: 37px;
+    margin-top: 15px;
+    display: block;
+}
+
+.forminator-ui input::placeholder {
+    color: #959595;
+}
+
+.elementor-widget-text-editor strong {
+    color: var(--e-global-color-text);
+    font-family: var(--e-global-typography-f5ab29b-font-family), Sans-serif;
+    font-weight: var(--e-global-typography-338f8d6-font-weight);
+    line-height: 26px;
+    display: block;
+    margin-top: 40px;
+}
+
+.elementor-widget-text-editor strong+br {
+    display: none;
+}
+
+.elementor-location-footer .elementor-nav-menu--layout-horizontal .elementor-nav-menu {
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.elementor-location-footer li.menu-item.menu-item-type-custom .elementor-item {
+    justify-content: flex-start;
+}
+
+.elementor-location-footer li.menu-item.menu-item-type-custom .elementor-item.has-submenu .sub-arrow {
+    display: none;
+}
+
+.elementor-location-footer .elementor-nav-menu--main .elementor-nav-menu ul {
+    position: static;
+    display: block !important;
+    height: 100%;
+}
+
+.elementor-location-footer li.menu-item.menu-item-type-custom {
+    flex-direction: column;
+}
+
+.elementor-location-footer .elementor-nav-menu--dropdown {
+    font-size: 14px;
+    background-color: transparent;
+}
+
+.elementor-location-footer li.menu-item.menu-item-type-custom .elementor-nav-menu--dropdown a {
+    width: fit-content;
+    border: none;
+}
+
+.elementor-location-footer .elementor-nav-menu:after {
+    content: none;
+}
+
+.elementor-location-footer li.menu-item.menu-item-type-custom .elementor-nav-menu--dropdown a:hover {
+    background: none;
+}
+
+.elementor-location-footer .elementor-widget-heading h2 {
+    padding: 0;
+}
+
+.elementor-location-footer .footer-bottom .elementor-nav-menu--layout-horizontal .elementor-nav-menu {
+    justify-content: end;
+    display: flex;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: 0;
+}
+
+.elementor-location-footer .elementor-widget-heading h2:hover {
+    background: none;
+}
+
+.elementor-location-footer .elementor-nav-menu>li.menu-item.menu-item-type-custom:nth-child(5n+2) {
+    position: relative;
+    left: 50px;
+}
+
+.elementor-location-footer .elementor-nav-menu>li.menu-item.menu-item-type-custom:nth-child(5n+3) {
+    position: relative;
+    left: -30px;
+}
+
+.elementor-location-footer .elementor-nav-menu>li.menu-item.menu-item-type-custom:nth-child(5n+4) {
+    position: relative;
+    right: 15px;
+}
+
+.elementor-location-footer .elementor-widget-text-editor a {
+    font-weight: inherit;
+}
+
+.elementor-location-footer .elementor-widget-text-editor a:hover {
+    color: var(--e-global-color-accent);
+    fill: var(--e-global-color-accent);
+}
+
+.elementor-location-footer .elementor-widget-heading a {
+    font-weight: var(--e-global-typography-023da94-font-weight);
+}
+
+@media screen and (max-width: 1366.98px) {
+.elementor-location-footer .elementor-nav-menu>li.menu-item.menu-item-type-custom:nth-child(5n+2) {
+    left: 15px;
+}
+.elementor-location-footer .elementor-nav-menu>li.menu-item.menu-item-type-custom:nth-child(5n+3) {
+    left: auto;
+    right: 70px;
+}
+.elementor-location-footer .elementor-nav-menu>li.menu-item.menu-item-type-custom:nth-child(5n+4) {
+    right: 28px;
+}
+.elementor-location-footer .elementor-nav-menu>li.menu-item.menu-item-type-custom:last-child {
+    position: relative;
+    right: 37px;
+}
+}
+
+@media screen and (max-width: 1024.98px) {
+.elementor-location-footer .elementor-nav-menu--layout-horizontal .elementor-nav-menu {
+    display: block;
+}
+
+.elementor-location-footer .elementor-nav-menu>li.menu-item.menu-item-type-custom:nth-child(5n+2) {
+    left: 0;
+}
+
+.elementor-location-footer .elementor-nav-menu>li.menu-item.menu-item-type-custom:nth-child(5n+3) {
+    left: 0;
+}
+
+.elementor-location-footer .elementor-nav-menu>li.menu-item.menu-item-type-custom:nth-child(5n+4) {
+    right: 0;
+}
+.elementor-location-footer .elementor-nav-menu>li.menu-item.menu-item-type-custom:last-child {
+    right: 0;
+}
+.elementor-location-footer .elementor-nav-menu>li.menu-item.menu-item-type-custom:first-child {
+    float: left;
+    width: 57%;
+    height: 100%;
+}
+
+.elementor-location-footer .footer-bottom .elementor-nav-menu--layout-horizontal .elementor-nav-menu {
+    justify-content: start;
+    margin-left: 0;
+}
+
+.elementor-location-footer .elementor-widget-container p {
+    margin-bottom: 0;
+}
+
+.elementor-location-footer .elementor-widget-container p a {
+    font-size: var(--e-global-typography-4cc75b9-font-size);
+    line-height: var(--e-global-typography-4cc75b9-line-height);
+    letter-spacing: var(--e-global-typography-4cc75b9-letter-spacing);
+    word-spacing: var(--e-global-typography-4cc75b9-word-spacing);
+}
+
+.elementor-location-footer .elementor-nav-menu--main .elementor-nav-menu ul {
+    width: 100%;
+    margin-top: 2px;
+}
+}

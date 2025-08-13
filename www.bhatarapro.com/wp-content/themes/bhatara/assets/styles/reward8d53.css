@@ -1,0 +1,363 @@
+.reward-container .reward-container__left {
+    max-width: 517.76px;
+    min-height: 412px;
+    margin-right: 8.2em;
+    margin-top: 9.3em;
+    margin-left: .45em;
+}
+
+.reward-container .reward-container__left h2 {
+    font-family: 'Noto Sans Thai';
+    font-weight: 600;
+    font-size: 35px;
+    line-height: 63px;
+    color: rgba(0, 0, 0, 1);
+    margin-top: unset;
+    margin-bottom: unset;
+}
+
+.reward-container .reward-container__left h4 {
+    color: rgba(87, 217, 163, 1);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+    margin-top: .6em;
+    margin-bottom: unset;
+}
+
+.reward-container .reward-container__left p {
+    font-family: 'Noto Sans Thai';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30px;
+    text-align: left;
+    margin-top: unset;
+}
+
+.reward-container  {
+    margin-left: 16.2%;
+    overflow: hidden;
+}
+
+.reward-container .reward-container__right .reward-container__thumbnails__image {
+    width: 100%;
+    height: 387.86px;
+    overflow: hidden;
+}
+
+.reward-container .reward-container__right .reward-container__thumbnails__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 1s;
+}
+
+.reward-container .reward-container__group {
+    display: flex;
+    flex-direction: row;
+}
+
+.reward-container .reward-container__group > div:last-child {
+    overflow: hidden;
+    width: 100%;
+    margin-top: 7em;
+}
+
+.reward-container .slide-controller {
+    display: flex;
+    flex-direction: row;
+    width: 104.51px;
+    height: 45.18px;
+    justify-content: space-between;
+    margin-top: 3.2em;
+}
+
+.reward-container .slide-controller > div {
+    width: 45px;
+    height: 45.18px;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    cursor: pointer;
+}
+
+.reward-container .slide-controller .button-prev,
+.reward-container .slide-controller .button-next {
+    width: 45px;
+    height: 45px;
+    background-color: var(--e-n-carousel-arrow-normal-color, hsla(0, 0%, 93.3%, .9));
+    background-image: url('../images/btn_arr.svg');
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-position: left center;
+    border-radius: 0px 44px 44px 0px;
+}
+
+.reward-container .slide-controller .button-prev:hover,
+.reward-container .slide-controller .button-next:hover {
+    background-color: var(--e-global-color-secondary);
+}
+
+.reward-container .slide-controller .button-prev {
+    transform: rotateY(180deg);
+}
+
+.reward-container .reward-container__group > div:last-child .reward-container__description {
+    font-family: 'Noto Sans Thai';
+    text-align: center;
+    /*min-height: calc(100% - 387.86px);*/
+    display: flex;
+    align-items: center;
+    /*justify-content: center;*/
+    flex-direction: column;
+    padding-bottom: 1em;
+}
+
+.reward-container .reward-container__group > div:last-child .reward-container__description h4 {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+    text-align: center;
+    margin-top: 1.1em;
+    margin-bottom: 0em;
+    color: rgba(26, 26, 26, 1);
+}
+
+.reward-container .reward-container__group > div:last-child .reward-container__description p {
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 30px;
+    margin-top: 0.7em;
+    color: rgba(0, 0, 0, 1);
+    letter-spacing: .015em;
+    margin-bottom: unset;
+}
+
+.reward-container .reward-container__right .swiper-slide:hover .reward-container__description {
+    background-color: rgba(217, 217, 217, 1);
+    transition: .5s;
+    padding: 0 1em;
+    padding-bottom: 1em;
+    overflow: hidden;
+}
+.reward-container .reward-container__right .swiper-slide:hover .reward-container__description p {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    height: 60px;
+    /*transition: 1s;*/
+    /*animation-name: show-details;*/
+    /*animation-fill-mode: forwards;*/
+    /*animation-timing-function: linear;*/
+    /*animation-iteration-count: 99999;*/
+    /*overflow: hidden;*/
+    /*display: -webkit-box;*/
+    /*-webkit-line-clamp: 2;*/
+    /*-webkit-box-orient: vertical;*/
+}
+
+.reward-container .reward-container__right .swiper-slide .reward-container__description p {
+    height: 0px;
+    overflow: hidden;
+    transition: height .5s;
+}
+
+.reward .swiper2 .swiper-slide {
+    width: 38.5%;
+    cursor: pointer;
+}
+
+/*.reward .swiper2 .swiper-slide:hover img {*/
+/*    transform: scale(1.1);*/
+/*}*/
+
+.reward .swiper2 .swiper-slide:hover .reward-container__description h4 {
+    color: rgba(26, 26, 26, 1);
+    font-weight: 700;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.reward-container .reward-container__group > div:last-child .reward-container__description p {
+    height: 0px;
+    overflow: hidden;
+}
+
+@keyframes show-details {
+    0% {
+        height: 0px;
+        overflow: hidden;
+    }
+
+    100% {
+        height: 100%;
+        overflow: unset;
+    }
+}
+
+.reward .swiper2 {
+    height: 37em;
+}
+
+@media screen and (min-width: 2500px) {
+    .reward .swiper2 .swiper-slide {
+        width: 25%;
+    }
+}
+
+@media screen and (max-width: 1800px){
+    .reward-container {
+        margin-left: 14%;
+        overflow: hidden;
+    }
+}
+
+@media screen and (max-width: 1700px) {
+    .reward .swiper2 .swiper-slide {
+        width: 40%;
+    }
+}
+
+@media screen and (max-width: 1600px) {
+    .reward .swiper2 .swiper-slide {
+        width: 40%;
+        cursor: pointer;
+    }
+
+    .reward-container .reward-container__left {
+        margin-right: 4.2em;
+    }
+}
+
+@media screen and (max-width: 1440px) {
+    .reward .swiper2 .swiper-slide {
+        width: 45%;
+        cursor: pointer;
+    }
+
+    .reward-container {
+        margin-left: 10%;
+        overflow: hidden;
+    }
+
+    .reward-container .reward-container__left {
+        margin-right: 4em;
+    }
+}
+
+@media screen and (max-width: 1366px) {
+    .reward .swiper2 .swiper-slide {
+        width: 54%;
+        cursor: pointer;
+    }
+
+    .reward-container {
+        margin-left: 8.3%;
+        margin-top: -1.9em;
+    }
+
+    .reward-container .reward-container__left {
+        margin-top: 2em;
+    }
+
+    .reward-container .reward-container__group > div:last-child {
+        margin-top: 0em;
+    }
+
+    .reward-container .reward-container__left {
+        margin-right: 3.78em;
+    }
+
+    .reward-container .reward-container__group > div:last-child .reward-container__description h4 {
+        margin-top: 2.1em;
+    }
+}
+
+
+@media screen and (max-width: 1200px) {
+    .reward-container {
+        margin-left: 4%;
+        margin-top: unset;
+    }
+
+    .reward-container .swiper2 .swiper-slide {
+        width: 60%;
+    }
+
+    .about-us-container .reward {
+        min-height: 700px;
+    }
+}
+
+@media screen and (max-width: 1100px) {
+    .reward-container .swiper2 .swiper-slide {
+        width: 90%;
+    }
+}
+
+@media screen and (max-width: 980px) {
+    .reward-container .reward-container__group > div:last-child {
+        margin-left: 2.2em;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .reward-container .reward-container__right .reward-container__thumbnails__image {
+        height: 348.78px;
+    }
+
+    .reward-container .reward-container__group > div:last-child .reward-container__description h4 {
+        margin-top: 1.1em;
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+    .reward-container .reward-container__group > div:last-child .reward-container__description p {
+        margin-top: .5em;
+    }
+
+    .reward-container .reward-container__left h4 {
+        margin-top: 1.9em;
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 30px;
+        padding-left: 4px;
+    }
+
+    .reward-container .reward-container__left p {
+        padding-left: .2em;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 30px;
+    }
+
+    .reward-container .slide-controller {
+        display: none;
+    }
+
+    .reward .swiper2 {
+        height: 30.1em;
+    }
+
+    .reward-container .reward-container__left {
+        min-height: 342px;
+    }
+
+    .reward .swiper2 .swiper-slide:hover .reward-container__description h4 {
+        -webkit-line-clamp: 1;
+    }
+
+    .reward-container .reward-container__right .reward-container__thumbnails__image img {
+        object-fit: fill;
+    }
+}
+
+
+@media screen and (max-width: 1350px) {
+    .reward-container .swiper2 .swiper-slide {
+        width: 60%;
+    }
+}

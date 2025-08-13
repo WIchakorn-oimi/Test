@@ -1,0 +1,551 @@
+@media screen and (min-width: 1366px) and (max-width: 1919px) {
+    .about-us-banner-animation .heading-animation__content-container h1 {
+        margin-top: 3.79em;
+    }
+
+    .about-us-page-description {
+        margin-top: 19.1em !important;
+    }
+
+    .about-us-container .we-complete-container__content {
+        margin-top: 3em;
+        margin-left: unset;
+    }
+
+    .about-us-container .view {
+        margin-top: 7.6em;
+        margin-bottom: 2.6em;
+    }
+
+    .about-us-container .view .e-con-inner > div:first-child {
+        margin-left: 5.6em;
+    }
+
+    .about-us-container .view .e-con-inner > div:last-child {
+        margin-left: 4.2em;
+    }
+
+    .about-us-container .strong {
+        padding-top: 6.3em;
+    }
+
+    .about-us-container .strong h2 {
+        margin-left: 0.3em;
+    }
+
+    .about-us-container .strong .microsoft {
+        margin-left: 0.5em;
+    }
+
+    /*.about-us-container .strong .microsoft br {*/
+    /*    display: none;*/
+    /*}*/
+
+    .about-us-container .strong .microsoft strong {
+        display: inline-block;
+        margin-top: unset;
+    }
+
+    .about-us-container .strong .microsoft p {
+        max-width: 80%;
+        margin: 0 auto;
+        padding-left: 1.6em;
+        padding-top: 0.25em;
+    }
+
+    .about-us-container .strong .elementor-widget-widget_section_microsoft_dynamics {
+        margin-top: 1.1em;
+        margin-left: 0.3em;
+    }
+
+    .about-us-container .strong .text {
+        margin-top: 1.8em;
+        margin-left: 0.5em;
+    }
+
+    .about-us-container .footer-banner {
+        margin-top: -1.95em;
+    }
+
+    .about-us-container .footer-banner .elementor-widget-text-editor p {
+        margin-top: -0.5em;
+        margin-bottom: 0.7em;
+    }
+
+    .about-us-container .footer-banner > div > div {
+        margin-left: 8em;
+    }
+
+    .about-us-container .footer-banner > div > div > div:last-child {
+        margin-left: -.5em;
+    }
+}
+
+@media screen and (max-width: 1366px) {
+    .about-us-container .banner-container {
+        margin-top: -1.4em;
+    }
+
+    .about-us-container .strong {
+        padding-top: 3.6em;
+    }
+
+    .about-us-container .strong .text p {
+        margin-top: 0.8em;
+    }
+
+    .about-us-container .reward {
+        margin-top: -1.4em;
+    }
+}
+
+@media screen and (max-width: 1365px) {
+    .about-us-container .reward {
+        margin-top: unset;
+    }
+}
+
+@media screen and (min-width: 431px) and (max-width: 1200px) {
+    .about-us-container .view .e-con-inner > div:first-child {
+        margin-left: 3em;
+    }
+
+    .about-us-container .strong > div:nth-child(2) > div {
+        width: 80%;
+    }
+
+    .about-us-container .strong > div:nth-child(2) > div .swiper-slide {
+        width: 33.33%;
+    }
+}
+
+@media screen and (min-width: 431px) and (max-width: 980px) {
+    .strong-container .gradient {
+        width: 100%;
+    }
+
+    .about-us-container .about-us-page-description {
+        padding: 0 1em;
+    }
+
+    .reward-container .reward-container__group {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .reward-container .swiper2 .swiper-slide {
+        width: 35%;
+    }
+
+    .reward-container .reward-container__left {
+        max-width: 100%;
+        min-height: unset;
+        margin: 0 3%;
+    }
+
+    .reward-container .slide-controller {
+        display: none;
+    }
+
+    .reward-container {
+        margin: unset;
+    }
+}
+
+
+@media screen and (min-width: 768px) and (max-width: 1365px) {
+    .about-us-banner-animation .heading-animation__content-container h1 {
+        margin-top: 2em;
+    }
+
+    .strong-container {
+        padding-left: unset;
+    }
+
+    .about-us-container .we-complete-your-art {
+        padding: 0 3%;
+    }
+
+    .reward-container .swiper2 .swiper-slide {
+        width: 40%;
+    }
+}
+
+
+@media screen and (max-width: 1350px) {
+    .reward-container .swiper2 .swiper-slide {
+        width: 60%;
+    }
+}
+
+@media screen and (max-width: 1050px) {
+    .reward-container .swiper2 .swiper-slide {
+        width: 75%;
+    }
+}
+
+@media screen and (max-width: 980px) {
+    .reward-container .swiper2 .swiper-slide {
+        width: 33.333%;
+    }
+}
+
+@media screen and (max-width: 980px) {
+    .reward-container .swiper2 .swiper-slide {
+        width: 45%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .about-us-container .we-complete-your-art {
+        padding: 0 7%;
+    }
+
+    .reward-container .swiper2 .swiper-slide {
+        width: 55%;
+    }
+
+    .about-us-container .strong h2::after {
+        height: 50px;
+    }
+
+    .about-us-container .strong h2::after {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 680px) {
+    .about-us-container .strong-container {
+        padding: unset;
+    }
+}
+
+@media screen and (max-width: 1365px) and (min-width: 431px) {
+
+    .view > div {
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    .about-us-container .view .e-con-inner > div:first-child,
+    .about-us-container .view .e-con-inner > div:last-child{
+        margin-left: unset;
+    }
+
+    .strong-container .strong__col-right,
+    .strong-container .strong__col-left {
+        display: none;
+    }
+
+    .strong-container {
+        flex-direction: column;
+    }
+
+    .about-us-container .strong__item-col-right {
+        flex-direction: column-reverse;
+    }
+
+    .about-us-container .strong .text {
+        padding: 0 2em;
+    }
+
+    .about-us-container .swiper-pagination3 {
+        display: none;
+    }
+
+    .about-us-container .about-us-page-description {
+        margin-top: 19em !important;
+    }
+
+}
+
+@media screen and (min-width: 431px) and (max-width: 800px) {
+    .strong-container .gradient {
+        display: none;
+    }
+}
+
+@media screen and (min-width: 431px) and (max-width: 525px) {
+
+    .about-us-container .view .e-con-inner > div:first-child, .about-us-container .view .e-con-inner > div:last-child {
+        width: 80%
+    }
+    .about-us-container .view-item-container {
+        width: 100% !important;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .about-us-container .view .e-con-inner > div .view-item-container {
+        max-width: 430px;
+        width: 100% !important;
+    }
+
+    .about-us-banner-animation .heading-animation__content-container h1 {
+        margin-top: 4.1em;
+    }
+
+    .about-us-page-description {
+        margin-top: 13.4em !important;
+    }
+
+    .about-us-page-description h2 {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    .about-us-page-description .elementor-widget-text-editor p {
+        margin-top: 0.3em;
+        padding: 0 2em;
+    }
+
+    .about-us-container .we-complete-your-art__heading .strong-art {
+        font-weight: 400;
+        font-size: 24px;
+        line-height: 35px;
+    }
+
+    .about-us-container .we-complete-container__content {
+        width: 52%;
+        margin: 0 auto;
+        margin-top: -2.86em;
+    }
+
+    .about-us-container .we-complete-container__content .we-complete-your-art__heading {
+        margin-top: 1.6em;
+        margin-left: -0.3em;
+        padding-top: unset;
+    }
+
+    .about-us-container .we-complete-container__content > div > div {
+        padding-top: unset;
+        margin-top: -1.7em;
+    }
+
+    .about-us-container .we-complete-container__content .we-complete-your-art__heading .strong-art::before {
+        width: 94px;
+        top: 24px;
+        left: 3px;
+    }
+
+    .about-us-container .view .e-con-inner > div:first-child,
+    .about-us-container .view .e-con-inner > div:last-child{
+        margin-left: 3.8em;
+    }
+
+    .about-us-container .view {
+        margin-top: unset;
+        margin-bottom: -3em;
+    }
+
+    .about-us-container .view-item-container .view-item-container__icon-img {
+        width: 120.38px;
+        height: 122px;
+        top: -39px;
+        left: -38px;
+    }
+
+    .about-us-container .view-item-container .view-item-container__group {
+        width: 331.26px;
+    }
+
+    .about-us-container .view-item-container .view-item-container__box h3 {
+        font-weight: 600;
+        font-size: 26px;
+        line-height: 46.5px;
+        margin-top: 0.6em;
+    }
+
+    .about-us-container .view-item-container .view-item-container__box h4 {
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 24px;
+        margin-top: 1em;
+    }
+
+    .about-us-container .view-item-container .view-item-container__box p {
+        line-height: 24px;
+        margin-top: 0.65em;
+    }
+
+    .about-us-container .view-item-container .view-item-container__box {
+        padding: 3px 40px 1px 79px !important;
+    }
+
+    .about-us-container .view > div > div:last-child h4 {
+        margin-top: 0em;
+    }
+
+    .about-us-container .strong {
+        margin-top: 6em;
+        padding-top: 5em;
+    }
+
+    .strong .microsoft {
+        width: 75%;
+        margin: 0 auto;
+        margin-top: -0.65em;
+    }
+
+    .strong-container {
+        padding-left: unset;
+    }
+
+    .about-us-container .strong .text {
+        margin-top: 1.4em;
+        padding: 0 2.5em;
+    }
+
+    .about-us-container .footer-banner .elementor-widget-text-editor p {
+        margin-top: unset;
+        margin-bottom: unset;
+        padding: 0 1em;
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 29px;
+    }
+
+    .strong-container .gradient {
+        display: none;
+    }
+
+    .about-us-container .we-complete-your-art {
+        margin-top: unset;
+    }
+
+    .about-us-container .banner-container {
+        margin-top: -1em;
+    }
+
+    .about-us-container .we-complete-your-art {
+        padding: unset;
+    }
+
+    .strong-container .strong__center {
+        margin-top: -1.1em;
+    }
+
+    .about-us-container .banner-container__swiper .swiper-slide {
+        width: 33.33%;
+    }
+
+    .strong-container .strong__item-col-right h4 {
+        margin-top: -.1em;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 22px;
+        text-align: center;
+    }
+
+    .about-us-container .strong > div:nth-child(2) > div {
+        width: 100%;
+    }
+
+    .strong__item-title {
+        max-width: 14em;
+        margin-top: 1.15em;
+    }
+
+    .swiper3 .swiper-scrollbar {
+        width: 86% !important;
+        height: 8px;
+        margin: 0 auto;
+        margin-top: .2em;
+    }
+
+    .about-us-container .strong .text p {
+        margin-top: 0.3em;
+    }
+
+    .reward-container .reward-container__group {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .reward-container {
+        margin-left: unset;
+    }
+
+    .about-us-container .reward {
+        margin-top: 1em;
+    }
+
+    .about-us-container .reward-container .reward-container__group > div:last-child {
+        margin-top: 7.5em;
+        margin-left: 2.2em;
+    }
+
+    .reward-container .swiper2 .swiper-slide {
+        width: 81.5%;
+    }
+
+    .reward-container .reward-container__left h2 {
+        display: none;
+    }
+
+    .about-us-container .footer-banner > div >div > div:last-child h3 {
+        font-weight: 600;
+        font-size: 36px;
+        line-height: 65px;
+    }
+
+    .about-us-container .footer-banner > div >div > div:last-child h3 {
+        margin-top: -.2em;
+    }
+
+    .about-us-container .footer-banner {
+        margin-top: -.3em;
+    }
+
+    .about-us-container .we-complete-container__content .we-complete-your-art__heading h3,
+    .about-us-container .we-complete-container__content > div > div:last-child h3 {
+        font-size: 24px !important;
+    }
+}
+
+@media screen and (max-width: 625px) {
+    .about-us-container .we-complete-container__content {
+        width: 62%;
+    }
+}
+
+@media screen and (max-width: 525px) {
+    .about-us-container .we-complete-container__content {
+        width: 82%;
+    }
+}
+
+@media screen and (max-width: 429px) {
+    .about-us-container .footer-banner {
+        margin-top: -0.2em;
+    }
+
+    .about-us-container .view .e-con-inner > div:first-child, .about-us-container .view .e-con-inner > div:last-child {
+        margin-left: 1.8em;
+    }
+
+    .about-us-container .banner-container__swiper .swiper-slide {
+        width: 50%;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .about-us-container .view .e-con-inner > div:first-child,
+    .about-us-container .view .e-con-inner > div:last-child {
+        margin-left: .5em;
+    }
+
+    .about-us-container .view-item-container .view-item-container__box {
+        padding: 3px 20px 10px 20px !important;
+    }
+
+    .about-us-container .view-item-container .view-item-container__icon-img {
+        display: none;
+    }
+
+    .about-us-container .view-item-container .view-item-container__group {
+        width: 100%;
+    }
+}

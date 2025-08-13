@@ -1,0 +1,470 @@
+HTTrack3.49-2+htsswf+htsjava launched on Wed, 13 Aug 2025 13:37:04 at https://www.bhatarapro.com +*.bhatarapro.com/*
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://www.bhatarapro.com -O1 "D:\bhatarapro_clone\bhatarapro_clone" +*.bhatarapro.com/* )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+13:41:48	Error: 	"Not Found" (404) at link https://www.bhatarapro.com/xmlrpc.php?rsd (from https://www.bhatarapro.com/)
+13:41:48	Error: 	"Bad Request" (400) at link https://www.bhatarapro.com/wp-admin/admin-ajax.php (from https://www.bhatarapro.com/)
+13:42:15	Warning: 	Moved Permanently for https://www.bhatarapro.com/biz-apps/
+13:42:15	Warning: 	File has moved from https://www.bhatarapro.com/biz-apps/ to https://www.bhatarapro.com/dynamics-365-field-service/
+13:43:07	Warning: 	Moved Permanently for https://www.bhatarapro.com/microsoft-dynamic-365-sales/
+13:43:07	Warning: 	File has moved from https://www.bhatarapro.com/microsoft-dynamic-365-sales/ to https://www.bhatarapro.com/dynamics-365-sales/
+13:43:48	Warning: 	Moved Permanently for https://www.bhatarapro.com/microsoft-dynamics-365-human/
+13:43:48	Warning: 	File has moved from https://www.bhatarapro.com/microsoft-dynamics-365-human/ to https://www.bhatarapro.com/dynamics-365-human-resources/
+13:47:42	Warning: 	Moved Permanently for https://www.bhatarapro.com/desktop-devices/
+13:47:42	Warning: 	File has moved from https://www.bhatarapro.com/desktop-devices/ to https://www.bhatarapro.com/devices-peripheral/
+13:47:42	Warning: 	Moved Permanently for https://www.bhatarapro.com/about/
+13:47:42	Warning: 	File has moved from https://www.bhatarapro.com/about/ to https://www.bhatarapro.com/about-u/
+13:48:39	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity/xdr-tech-solution-จาก-2-ต่าย-fortigate-sentinelone-6-june-25/ (from https://www.bhatarapro.com/)
+13:48:45	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity/ฟรีสัมมนา-เดินหน้าท้าวิ/ (from https://www.bhatarapro.com/)
+13:48:49	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity/อบรม-security-fundamental-framework/ (from https://www.bhatarapro.com/)
+13:49:52	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/en/microsoft-dynamics-365-supply-chain-management/
+13:49:52	Warning: 	File has moved from https://www.bhatarapro.com/en/en/microsoft-dynamics-365-supply-chain-management/ to https://www.bhatarapro.com/en/microsoft-dynamics-365-supply-chain-management/
+13:50:11	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/hrm-apps/
+13:50:11	Warning: 	File has moved from https://www.bhatarapro.com/en/hrm-apps/ to https://www.bhatarapro.com/en/hrm-apps-en/
+13:50:15	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/resources-management/
+13:50:15	Warning: 	File has moved from https://www.bhatarapro.com/en/resources-management/ to https://www.bhatarapro.com/en/resources-management-resources-management-hrm/
+13:51:04	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/cloud/
+13:51:04	Warning: 	File has moved from https://www.bhatarapro.com/en/cloud/ to https://www.bhatarapro.com/en/clouds/
+13:51:56	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/symantec/
+13:51:56	Warning: 	File has moved from https://www.bhatarapro.com/en/symantec/ to https://www.bhatarapro.com/en/symantec-en/
+13:52:47	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/activity/ขยายยอมรับร่วมมือสินค้/ (from https://www.bhatarapro.com/en/)
+13:53:23	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/activity/kanna-เครื่องมือการทำงาน-co-share-station/ (from https://www.bhatarapro.com/en/)
+13:53:23	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/activity/seminar-dynamics365-hr-focus-3-nov-23-เวลา-8-13-30-s31-hotel-bkk/ (from https://www.bhatarapro.com/en/)
+13:53:30	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/activity/seminar-d365-scm-25-oct-23-the-tide-บางแสน/ (from https://www.bhatarapro.com/en/)
+13:53:30	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/activity/ธุรกิจคัดเลือกซื้อขายธ-4/ (from https://www.bhatarapro.com/en/)
+13:53:39	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1108
+13:53:39	Warning: 	File has moved from https://www.bhatarapro.com/?p=1108 to https://www.bhatarapro.com/service/
+13:53:41	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=766
+13:53:41	Warning: 	File has moved from https://www.bhatarapro.com/?p=766 to https://www.bhatarapro.com/success-stories/
+13:55:09	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/careers/developer-programmer-สำหรับ-applications-dynamics-365-finance-operation-business-central-hr-retail/ (from https://www.bhatarapro.com/careers/)
+13:55:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1485
+13:55:31	Warning: 	File has moved from https://www.bhatarapro.com/?p=1485 to https://www.bhatarapro.com/microsoft-dynamics-365-supply-chain-management-operation/
+13:55:32	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1482
+13:55:32	Warning: 	File has moved from https://www.bhatarapro.com/?p=1482 to https://www.bhatarapro.com/microsoft-dynamics-365-business-central/
+13:55:33	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=2040
+13:55:33	Warning: 	File has moved from https://www.bhatarapro.com/?p=2040 to https://www.bhatarapro.com/microsoft-dynamics-365-field-service/
+13:55:33	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1487
+13:55:33	Warning: 	File has moved from https://www.bhatarapro.com/?p=1487 to https://www.bhatarapro.com/microsoft-dynamics-365-finance/
+13:55:39	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=7012
+13:55:39	Warning: 	File has moved from https://www.bhatarapro.com/?p=7012 to https://www.bhatarapro.com/microsoft-dynamics-365-with-ai-copilot/
+13:55:39	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1480
+13:55:39	Warning: 	File has moved from https://www.bhatarapro.com/?p=1480 to https://www.bhatarapro.com/ls-retail/
+13:55:39	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1489
+13:55:39	Warning: 	File has moved from https://www.bhatarapro.com/?p=1489 to https://www.bhatarapro.com/microsoft365/
+13:55:45	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=4001
+13:55:45	Warning: 	File has moved from https://www.bhatarapro.com/?p=4001 to https://www.bhatarapro.com/microsoft-copilot/
+13:56:14	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1702
+13:56:14	Warning: 	File has moved from https://www.bhatarapro.com/?p=1702 to https://www.bhatarapro.com/hrm-apps/
+13:56:26	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1717
+13:56:26	Warning: 	File has moved from https://www.bhatarapro.com/?p=1717 to https://www.bhatarapro.com/resources-management/
+13:56:27	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1719
+13:56:27	Warning: 	File has moved from https://www.bhatarapro.com/?p=1719 to https://www.bhatarapro.com/linkedin/
+13:56:27	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1721
+13:56:27	Warning: 	File has moved from https://www.bhatarapro.com/?p=1721 to https://www.bhatarapro.com/hr-focus/
+13:56:27	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1704
+13:56:27	Warning: 	File has moved from https://www.bhatarapro.com/?p=1704 to https://www.bhatarapro.com/software/
+13:56:27	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1722
+13:56:27	Warning: 	File has moved from https://www.bhatarapro.com/?p=1722 to https://www.bhatarapro.com/adobe/
+13:56:27	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1724
+13:56:27	Warning: 	File has moved from https://www.bhatarapro.com/?p=1724 to https://www.bhatarapro.com/autocad/
+13:56:27	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1726
+13:56:27	Warning: 	File has moved from https://www.bhatarapro.com/?p=1726 to https://www.bhatarapro.com/power-platform/
+13:56:35	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1728
+13:56:35	Warning: 	File has moved from https://www.bhatarapro.com/?p=1728 to https://www.bhatarapro.com/insight-software/
+13:56:35	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1730
+13:56:35	Warning: 	File has moved from https://www.bhatarapro.com/?p=1730 to https://www.bhatarapro.com/etracking-ecounting/
+13:56:35	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=2086
+13:56:35	Warning: 	File has moved from https://www.bhatarapro.com/?p=2086 to https://www.bhatarapro.com/server/
+13:56:50	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=2088
+13:56:50	Warning: 	File has moved from https://www.bhatarapro.com/?p=2088 to https://www.bhatarapro.com/data-storage/
+13:57:06	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=2090
+13:57:06	Warning: 	File has moved from https://www.bhatarapro.com/?p=2090 to https://www.bhatarapro.com/network/
+13:57:25	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1790
+13:57:25	Warning: 	File has moved from https://www.bhatarapro.com/?p=1790 to https://www.bhatarapro.com/vmware/
+13:58:01	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1706
+13:58:01	Warning: 	File has moved from https://www.bhatarapro.com/?p=1706 to https://www.bhatarapro.com/cloud/
+13:58:02	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1784
+13:58:02	Warning: 	File has moved from https://www.bhatarapro.com/?p=1784 to https://www.bhatarapro.com/microsoft-azure/
+13:58:03	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1786
+13:58:03	Warning: 	File has moved from https://www.bhatarapro.com/?p=1786 to https://www.bhatarapro.com/huawei-cloud/
+13:58:03	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1788
+13:58:03	Warning: 	File has moved from https://www.bhatarapro.com/?p=1788 to https://www.bhatarapro.com/sis-cloud/
+13:58:03	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=2837
+13:58:03	Warning: 	File has moved from https://www.bhatarapro.com/?p=2837 to https://www.bhatarapro.com/nutanix-cloud-infrastructure/
+13:58:04	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=3776
+13:58:04	Warning: 	File has moved from https://www.bhatarapro.com/?p=3776 to https://www.bhatarapro.com/security/
+13:58:12	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=4007
+13:58:12	Warning: 	File has moved from https://www.bhatarapro.com/?p=4007 to https://www.bhatarapro.com/zscaler/
+13:58:20	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1792
+13:58:20	Warning: 	File has moved from https://www.bhatarapro.com/?p=1792 to https://www.bhatarapro.com/tenable-ad-security/
+13:58:23	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=2092
+13:58:23	Warning: 	File has moved from https://www.bhatarapro.com/?p=2092 to https://www.bhatarapro.com/firewall/
+13:58:37	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1795
+13:58:37	Warning: 	File has moved from https://www.bhatarapro.com/?p=1795 to https://www.bhatarapro.com/endpoint-protection/
+13:58:38	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1754
+13:58:38	Warning: 	File has moved from https://www.bhatarapro.com/?p=1754 to https://www.bhatarapro.com/eset/
+13:58:38	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1756
+13:58:38	Warning: 	File has moved from https://www.bhatarapro.com/?p=1756 to https://www.bhatarapro.com/kaspersky/
+13:58:38	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1758
+13:58:38	Warning: 	File has moved from https://www.bhatarapro.com/?p=1758 to https://www.bhatarapro.com/trendmicro/
+13:58:45	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1760
+13:58:45	Warning: 	File has moved from https://www.bhatarapro.com/?p=1760 to https://www.bhatarapro.com/symantec/
+13:58:45	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1797
+13:58:45	Warning: 	File has moved from https://www.bhatarapro.com/?p=1797 to https://www.bhatarapro.com/veeam-backup/
+13:59:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=755
+13:59:31	Warning: 	File has moved from https://www.bhatarapro.com/?p=755 to https://www.bhatarapro.com/blog/
+14:00:14	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/โลกยค-ai/ (from https://www.bhatarapro.com/blog/)
+14:00:14	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/ai-copilot-ที่มากับ-microsoft-dynamics-365/ (from https://www.bhatarapro.com/blog/)
+14:00:37	Warning: 	Moved Permanently for https://www.bhatarapro.com/activity/?feed=rss2
+14:00:37	Warning: 	File has moved from https://www.bhatarapro.com/activity/?feed=rss2 to https://www.bhatarapro.com/activity/feed/
+14:00:46	Error: 	"Not Found" (404) at link https://www.bhatarapro.com/2025/07/21/ (from https://www.bhatarapro.com/activity/)
+14:01:17	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity/ขยายยอมรับร่วมมือสินค้-2/ (from https://www.bhatarapro.com/activity/)
+14:01:18	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity/ธุรกิจคัดเลือกซื้อขายธ-2/ (from https://www.bhatarapro.com/activity/)
+14:01:18	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity/ภาษีเศรษฐกิจส่งออกวิสั-2/ (from https://www.bhatarapro.com/activity/)
+14:01:18	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity/ขยายยอมรับร่วมมือสินค้-3/ (from https://www.bhatarapro.com/activity/)
+14:01:18	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity/ธุรกิจคัดเลือกซื้อขายธ-3/ (from https://www.bhatarapro.com/activity/)
+14:01:18	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity/ภาษีเศรษฐกิจส่งออกวิสั-3/ (from https://www.bhatarapro.com/activity/)
+14:01:18	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity/ธุรกิจคัดเลือกซื้อขายธ-4/ (from https://www.bhatarapro.com/activity/)
+14:01:18	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity/ขยายยอมรับร่วมมือสินค้-4/ (from https://www.bhatarapro.com/activity/)
+14:01:18	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity/ภาษีเศรษฐกิจส่งออกวิสั-5/ (from https://www.bhatarapro.com/activity/)
+14:01:18	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity/ภาษีเศรษฐกิจส่งออกวิสั-4/ (from https://www.bhatarapro.com/activity/)
+14:01:19	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity/ขยายยอมรับร่วมมือสินค้/ (from https://www.bhatarapro.com/activity/)
+14:01:23	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1349
+14:01:23	Warning: 	File has moved from https://www.bhatarapro.com/?p=1349 to https://www.bhatarapro.com/contact-us/
+14:01:23	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6683
+14:01:23	Warning: 	File has moved from https://www.bhatarapro.com/?p=6683 to https://www.bhatarapro.com/activity/workshop-upskill-ep3-dynamics-365-on-subscription-administrator-6-june-25https-www-bhatarapro-com-activity-https-www-bhatarapro-com-activity-seminar-online-dynamics-365-copilot-for-procurement-purch/
+14:01:42	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6450
+14:01:42	Warning: 	File has moved from https://www.bhatarapro.com/?p=6450 to https://www.bhatarapro.com/activity/seminar-online-dynamics-365-copilot-for-procurement-purchase-21-apr-25/
+14:01:42	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6414
+14:01:42	Warning: 	File has moved from https://www.bhatarapro.com/?p=6414 to https://www.bhatarapro.com/activity/seminar-microsoft365-copilot-on-stage/
+14:01:42	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6394
+14:01:42	Warning: 	File has moved from https://www.bhatarapro.com/?p=6394 to https://www.bhatarapro.com/activity/training-product-3-feb-25/
+14:01:42	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6354
+14:01:42	Warning: 	File has moved from https://www.bhatarapro.com/?p=6354 to https://www.bhatarapro.com/activity/seminar-microsoft365-copilot/
+14:01:42	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=5957
+14:01:42	Warning: 	File has moved from https://www.bhatarapro.com/?p=5957 to https://www.bhatarapro.com/activity/seminar-aruba-ai-cloud-1-nov-24/
+14:01:42	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=5792
+14:01:42	Warning: 	File has moved from https://www.bhatarapro.com/?p=5792 to https://www.bhatarapro.com/activity/seminar-network-cisco-miraki-17-sep-24/
+14:01:42	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=489
+14:01:42	Warning: 	File has moved from https://www.bhatarapro.com/?p=489 to https://www.bhatarapro.com/dynamics-365-field-service/
+14:02:06	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=68
+14:02:06	Warning: 	File has moved from https://www.bhatarapro.com/?p=68 to https://www.bhatarapro.com/about-u/
+14:02:08	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=244
+14:02:08	Warning: 	File has moved from https://www.bhatarapro.com/?p=244 to https://www.bhatarapro.com/privacy-policy/
+14:02:08	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1484
+14:02:08	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1484 to https://www.bhatarapro.com/en/service/
+14:02:08	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1434
+14:02:08	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1434 to https://www.bhatarapro.com/en/biz-apps/
+14:02:08	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1483
+14:02:08	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1483 to https://www.bhatarapro.com/en/microsoft-dynamics-365-business-central-en/
+14:02:08	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1488
+14:02:08	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1488 to https://www.bhatarapro.com/en/microsoft-dynamics-365-finance/
+14:02:09	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1435
+14:02:09	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1435 to https://www.bhatarapro.com/en/microsoft-dynamic-365-sales/
+14:02:09	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1481
+14:02:09	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1481 to https://www.bhatarapro.com/en/ls-retail/
+14:02:09	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1490
+14:02:09	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1490 to https://www.bhatarapro.com/en/microsoft365/
+14:02:09	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1713
+14:02:09	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1713 to https://www.bhatarapro.com/en/microsoft-dynamics-365-human/
+14:02:09	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1718
+14:02:09	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1718 to https://www.bhatarapro.com/en/linkedin/
+14:02:09	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1720
+14:02:09	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1720 to https://www.bhatarapro.com/en/hr-focus/
+14:02:09	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1705
+14:02:09	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1705 to https://www.bhatarapro.com/en/software/
+14:02:09	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?page_id=1483
+14:02:09	Warning: 	File has moved from https://www.bhatarapro.com/en/?page_id=1483 to https://www.bhatarapro.com/en/microsoft-dynamics-365-business-central-en/
+14:02:09	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?page_id=1486
+14:02:09	Warning: 	File has moved from https://www.bhatarapro.com/en/?page_id=1486 to https://www.bhatarapro.com/en/microsoft-dynamics-365-supply-chain-management/
+14:02:09	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?page_id=1488
+14:02:09	Warning: 	File has moved from https://www.bhatarapro.com/en/?page_id=1488 to https://www.bhatarapro.com/en/microsoft-dynamics-365-finance/
+14:02:09	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?page_id=1490
+14:02:09	Warning: 	File has moved from https://www.bhatarapro.com/en/?page_id=1490 to https://www.bhatarapro.com/en/microsoft365/
+14:02:09	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?page_id=1481
+14:02:09	Warning: 	File has moved from https://www.bhatarapro.com/en/?page_id=1481 to https://www.bhatarapro.com/en/ls-retail/
+14:02:09	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1723
+14:02:09	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1723 to https://www.bhatarapro.com/en/adobe/
+14:02:09	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1725
+14:02:09	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1725 to https://www.bhatarapro.com/en/autocad/
+14:02:10	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1727
+14:02:10	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1727 to https://www.bhatarapro.com/en/power-platform/
+14:02:10	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1731
+14:02:10	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1731 to https://www.bhatarapro.com/en/etracking-ecounting/
+14:02:10	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=2087
+14:02:10	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=2087 to https://www.bhatarapro.com/en/server/
+14:02:15	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=2089
+14:02:15	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=2089 to https://www.bhatarapro.com/en/data-storage/
+14:02:19	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=2091
+14:02:19	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=2091 to https://www.bhatarapro.com/en/network/
+14:02:22	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1791
+14:02:22	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1791 to https://www.bhatarapro.com/en/vmware/
+14:02:22	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1785
+14:02:22	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1785 to https://www.bhatarapro.com/en/microsoft-azure/
+14:02:22	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1787
+14:02:22	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1787 to https://www.bhatarapro.com/en/huawei-cloud/
+14:02:22	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1789
+14:02:22	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1789 to https://www.bhatarapro.com/en/sis-cloud/
+14:02:22	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=3777
+14:02:22	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=3777 to https://www.bhatarapro.com/en/security-en/
+14:02:22	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=2093
+14:02:22	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=2093 to https://www.bhatarapro.com/en/firewall/
+14:02:25	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1793
+14:02:25	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1793 to https://www.bhatarapro.com/en/tenable-ad-security/
+14:02:25	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1796
+14:02:25	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1796 to https://www.bhatarapro.com/en/endpoint-protection/
+14:02:25	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1755
+14:02:25	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1755 to https://www.bhatarapro.com/en/eset/
+14:02:25	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1757
+14:02:25	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1757 to https://www.bhatarapro.com/en/kaspersky/
+14:02:25	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1759
+14:02:25	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1759 to https://www.bhatarapro.com/en/trendmicro/
+14:02:25	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1798
+14:02:25	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1798 to https://www.bhatarapro.com/en/veeam-backup/
+14:02:25	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1479
+14:02:25	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1479 to https://www.bhatarapro.com/en/desktop-devices/
+14:02:30	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1478
+14:02:30	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1478 to https://www.bhatarapro.com/en/about/
+14:02:30	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1354
+14:02:30	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1354 to https://www.bhatarapro.com/en/success-stories/
+14:02:34	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1602
+14:02:34	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1602 to https://www.bhatarapro.com/en/activity/dynamics-365-bc/
+14:02:41	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1600
+14:02:41	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1600 to https://www.bhatarapro.com/en/activity/seminar-d365-scm-22-mar-24/
+14:02:46	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1596
+14:02:46	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1596 to https://www.bhatarapro.com/en/activity/microsoft-365-copilot-will-help-you-improve-your-supply-chain-operation/
+14:02:50	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1598
+14:02:50	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1598 to https://www.bhatarapro.com/en/activity/enhance-your-business-with-microsoft-dynamics-365-bc/
+14:02:52	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1414
+14:02:52	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1414 to https://www.bhatarapro.com/en/activity/seminar-d365-bc-jump-29-aug-23/
+14:02:52	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=377
+14:02:52	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=377 to https://www.bhatarapro.com/en/privacy-policy/
+14:03:03	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/careers/developer-programmer-สำหรับ-applications-dynamics-365-finance-operation-business-central-hr-retail/ (from https://www.bhatarapro.com/en/careers/)
+14:03:12	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/careers/ผู้จัดการแผนกบัญชีและน/ (from https://www.bhatarapro.com/en/careers/)
+14:03:12	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/careers/นักเก็บเงิน-บัญชีการเงิ/ (from https://www.bhatarapro.com/en/careers/)
+14:03:12	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/careers/นักจัดการทีมงาน-และยอดข/ (from https://www.bhatarapro.com/en/careers/)
+14:03:12	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/careers/ผู้จัดการแผนกบัญชีและน/ (from https://www.bhatarapro.com/careers/page/2/)
+14:03:12	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/careers/นักเก็บเงิน-บัญชีการเงิ/ (from https://www.bhatarapro.com/careers/page/2/)
+14:03:19	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/careers/นักขาย-tele-sales-สินค้า-ทั่วไปแล/ (from https://www.bhatarapro.com/careers/page/2/)
+14:03:30	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6559
+14:03:30	Warning: 	File has moved from https://www.bhatarapro.com/?p=6559 to https://www.bhatarapro.com/careers/project-manager-2/
+14:03:30	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=5687
+14:03:30	Warning: 	File has moved from https://www.bhatarapro.com/?p=5687 to https://www.bhatarapro.com/careers/project-manager/
+14:03:30	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=5135
+14:03:30	Warning: 	File has moved from https://www.bhatarapro.com/?p=5135 to https://www.bhatarapro.com/careers/retail-bu/
+14:03:30	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=400
+14:03:30	Warning: 	File has moved from https://www.bhatarapro.com/?p=400 to https://www.bhatarapro.com/careers/application-consultant-manager-microsoft-dynamics-365-hr-hr-focus/
+14:03:30	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=399
+14:03:30	Warning: 	File has moved from https://www.bhatarapro.com/?p=399 to https://www.bhatarapro.com/careers/application-consultant-microsoft-dynamics-365-hr-hr-focus/
+14:03:30	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=398
+14:03:30	Warning: 	File has moved from https://www.bhatarapro.com/?p=398 to https://www.bhatarapro.com/careers/application-consultant-manager-microsoft-dynamics-365-fo-production/
+14:03:30	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=186
+14:03:30	Warning: 	File has moved from https://www.bhatarapro.com/?p=186 to https://www.bhatarapro.com/careers/application-consultant-microsoft-dynamics-365-fo-bc-finance-production-retail-service/
+14:03:30	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=394
+14:03:30	Warning: 	File has moved from https://www.bhatarapro.com/?p=394 to https://www.bhatarapro.com/careers/application-database-engineer-senior-assistant-manager/
+14:03:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=393
+14:03:31	Warning: 	File has moved from https://www.bhatarapro.com/?p=393 to https://www.bhatarapro.com/careers/system-cloud-engineer-asst-manager-cloud-network-security/
+14:03:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=391
+14:03:31	Warning: 	File has moved from https://www.bhatarapro.com/?p=391 to https://www.bhatarapro.com/careers/system-cloud-engineer-cloud-network-security/
+14:03:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1486
+14:03:31	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1486 to https://www.bhatarapro.com/en/microsoft-dynamics-365-supply-chain-management/
+14:03:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=802
+14:03:31	Warning: 	File has moved from https://www.bhatarapro.com/?p=802 to https://www.bhatarapro.com/dynamics-365-sales/
+14:03:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=4000
+14:03:31	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=4000 to https://www.bhatarapro.com/en/microsoft-copilot-365/
+14:03:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6503
+14:03:31	Warning: 	File has moved from https://www.bhatarapro.com/?p=6503 to https://www.bhatarapro.com/microsoft-365-business-plan-pricing-guide/
+14:03:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6538
+14:03:31	Warning: 	File has moved from https://www.bhatarapro.com/?p=6538 to https://www.bhatarapro.com/microsoft-office-tools/
+14:03:37	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1703
+14:03:37	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1703 to https://www.bhatarapro.com/en/hrm-apps-en/
+14:03:37	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1714
+14:03:37	Warning: 	File has moved from https://www.bhatarapro.com/?p=1714 to https://www.bhatarapro.com/dynamics-365-human-resources/
+14:03:37	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1716
+14:03:37	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1716 to https://www.bhatarapro.com/en/resources-management-resources-management-hrm/
+14:03:37	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1729
+14:03:37	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1729 to https://www.bhatarapro.com/en/insight-software/
+14:03:38	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=2128
+14:03:38	Warning: 	File has moved from https://www.bhatarapro.com/?p=2128 to https://www.bhatarapro.com/server/server-dell-r660/
+14:03:38	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=3100
+14:03:38	Warning: 	File has moved from https://www.bhatarapro.com/?p=3100 to https://www.bhatarapro.com/server/hp-server-proliant-dl360/
+14:03:38	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=2899
+14:03:38	Warning: 	File has moved from https://www.bhatarapro.com/?p=2899 to https://www.bhatarapro.com/server/__trashed/
+14:03:38	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=2129
+14:03:38	Warning: 	File has moved from https://www.bhatarapro.com/?p=2129 to https://www.bhatarapro.com/data_storage/data-storage-item-1/
+14:03:38	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=4631
+14:03:38	Warning: 	File has moved from https://www.bhatarapro.com/?p=4631 to https://www.bhatarapro.com/data_storage/dell-storage-array-del-me5024028/
+14:03:38	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=3106
+14:03:38	Warning: 	File has moved from https://www.bhatarapro.com/?p=3106 to https://www.bhatarapro.com/data_storage/hpe-storage-1060/
+14:03:38	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=2127
+14:03:38	Warning: 	File has moved from https://www.bhatarapro.com/?p=2127 to https://www.bhatarapro.com/network/cisco-network-catalyst-9400/
+14:03:38	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=3595
+14:03:38	Warning: 	File has moved from https://www.bhatarapro.com/?p=3595 to https://www.bhatarapro.com/network/aruba-instant-on-1960-12xgt-4sfp-switch-jl805a/
+14:03:38	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=3337
+14:03:38	Warning: 	File has moved from https://www.bhatarapro.com/?p=3337 to https://www.bhatarapro.com/network/d-link/
+14:03:38	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6618
+14:03:38	Warning: 	File has moved from https://www.bhatarapro.com/?p=6618 to https://www.bhatarapro.com/what-is-nas/
+14:03:43	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6602
+14:03:43	Warning: 	File has moved from https://www.bhatarapro.com/?p=6602 to https://www.bhatarapro.com/what-is-hci/
+14:03:43	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1707
+14:03:43	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1707 to https://www.bhatarapro.com/en/clouds/
+14:03:43	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=4006
+14:03:43	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=4006 to https://www.bhatarapro.com/en/zscaler/
+14:03:43	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=2126
+14:03:43	Warning: 	File has moved from https://www.bhatarapro.com/?p=2126 to https://www.bhatarapro.com/firewall/firewall-1-abc/
+14:03:43	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=5679
+14:03:43	Warning: 	File has moved from https://www.bhatarapro.com/?p=5679 to https://www.bhatarapro.com/firewall/product-paloato/
+14:03:43	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1761
+14:03:43	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1761 to https://www.bhatarapro.com/en/symantec-en/
+14:03:44	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6629
+14:03:44	Warning: 	File has moved from https://www.bhatarapro.com/?p=6629 to https://www.bhatarapro.com/what-is-san-storage/
+14:03:44	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1109
+14:03:44	Warning: 	File has moved from https://www.bhatarapro.com/?p=1109 to https://www.bhatarapro.com/devices-peripheral/
+14:03:48	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1384
+14:03:48	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1384 to https://www.bhatarapro.com/en/blog/
+14:03:48	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/พร้อมไหม-กับการ-implementmicrosoft-navision-หรือ-micros/ (from https://www.bhatarapro.com/en/blog/)
+14:03:50	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/dynamic-365-business-centralเหมาะกับธุรกิจแบบไห/ (from https://www.bhatarapro.com/en/blog/)
+14:03:50	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/การปรับตัวเข้าสู่-mass-personalized-ด้ว/ (from https://www.bhatarapro.com/en/blog/)
+14:03:53	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/เทรนด์ธุรกิจระดับ-global-ที่จ/ (from https://www.bhatarapro.com/en/blog/)
+14:03:53	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/5-เทคโนโลยีที่ต้องมี-ก่อ/ (from https://www.bhatarapro.com/en/blog/)
+14:04:00	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/ประโยชน์ของการย้าย-application-ขึ/ (from https://www.bhatarapro.com/en/blog/)
+14:04:00	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/ทำไมต้องจัดการ-supply-chain/ (from https://www.bhatarapro.com/en/blog/)
+14:04:02	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=7357
+14:04:02	Warning: 	File has moved from https://www.bhatarapro.com/?p=7357 to https://www.bhatarapro.com/what-is-ransomware/
+14:04:05	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=7345
+14:04:05	Warning: 	File has moved from https://www.bhatarapro.com/?p=7345 to https://www.bhatarapro.com/what-is-access-point/
+14:04:12	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=7332
+14:04:12	Warning: 	File has moved from https://www.bhatarapro.com/?p=7332 to https://www.bhatarapro.com/what-is-data-loss-prevention-dlp/
+14:04:12	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=7320
+14:04:12	Warning: 	File has moved from https://www.bhatarapro.com/?p=7320 to https://www.bhatarapro.com/what-is-server-types-and-how-to-choose/
+14:04:12	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=7303
+14:04:12	Warning: 	File has moved from https://www.bhatarapro.com/?p=7303 to https://www.bhatarapro.com/what-is-computer-network-for-business/
+14:04:20	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6898
+14:04:20	Warning: 	File has moved from https://www.bhatarapro.com/?p=6898 to https://www.bhatarapro.com/what-is-firewall/
+14:04:21	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/activity/?feed=rss2
+14:04:21	Warning: 	File has moved from https://www.bhatarapro.com/en/activity/?feed=rss2 to https://www.bhatarapro.com/en/activity/feed/
+14:04:21	Error: 	"Not Found" (404) at link https://www.bhatarapro.com/en/2024/06/05/ (from https://www.bhatarapro.com/en/activity/)
+14:04:21	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity_cat/ประชุมแผนงาน/ (from https://www.bhatarapro.com/en/activity/)
+14:04:21	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/activity/ขยายยอมรับร่วมมือสินค้-2/ (from https://www.bhatarapro.com/en/activity/)
+14:04:21	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/activity/ธุรกิจคัดเลือกซื้อขายธ-2/ (from https://www.bhatarapro.com/en/activity/)
+14:04:21	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/activity/ภาษีเศรษฐกิจส่งออกวิสั-2/ (from https://www.bhatarapro.com/en/activity/)
+14:04:21	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity_cat/ตรวจสุขภาพพนักงานประจำ/ (from https://www.bhatarapro.com/en/activity/)
+14:04:21	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/activity/ขยายยอมรับร่วมมือสินค้-3/ (from https://www.bhatarapro.com/en/activity/)
+14:04:21	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/activity/ธุรกิจคัดเลือกซื้อขายธ-3/ (from https://www.bhatarapro.com/en/activity/)
+14:04:21	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/activity/ขยายยอมรับร่วมมือสินค้-4/ (from https://www.bhatarapro.com/en/activity/)
+14:04:21	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/activity/ภาษีเศรษฐกิจส่งออกวิสั-5/ (from https://www.bhatarapro.com/en/activity/)
+14:04:21	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/en/activity/ภาษีเศรษฐกิจส่งออกวิสั-4/ (from https://www.bhatarapro.com/en/activity/)
+14:04:21	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/activity_cat/กิจกรรมเพื่อสังคม/ (from https://www.bhatarapro.com/en/activity/)
+14:04:23	Error: 	"Not Found" (404) at link https://www.bhatarapro.com/activity/feed/ (from https://www.bhatarapro.com/activity/?feed=rss2)
+14:04:41	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/spanการใช-ai-generative-ai-กบธรกจ-spanbusiness-use-cases/ (from https://www.bhatarapro.com/author/adminbhataraprogres/)
+14:04:41	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1494
+14:04:41	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1494 to https://www.bhatarapro.com/en/contact-us/
+14:04:46	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/กำเนด-microsoft-copilot-amp-ความสามารถระดบ-2/ (from https://www.bhatarapro.com/author/wichuda/)
+14:04:46	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/กำเนด-microsoft-copilot-amp-ความสามารถระดบ/ (from https://www.bhatarapro.com/author/wichuda/)
+14:04:53	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/microsoft-365-copilot-ผชวยรวยเสนหของคณในด/ (from https://www.bhatarapro.com/author/wichuda/)
+14:04:53	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/ระบบ-erp-คออะไร/ (from https://www.bhatarapro.com/author/wichuda/)
+14:04:56	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/ความเสี่ยงและการประเมิ/ (from https://www.bhatarapro.com/author/wichuda/)
+14:05:01	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6863
+14:05:01	Warning: 	File has moved from https://www.bhatarapro.com/?p=6863 to https://www.bhatarapro.com/what-is-digital-transformation/
+14:05:01	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6738
+14:05:01	Warning: 	File has moved from https://www.bhatarapro.com/?p=6738 to https://www.bhatarapro.com/what-is-wms/
+14:05:01	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6828
+14:05:01	Warning: 	File has moved from https://www.bhatarapro.com/?p=6828 to https://www.bhatarapro.com/what-is-supply-chain/
+14:05:01	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6843
+14:05:01	Warning: 	File has moved from https://www.bhatarapro.com/?p=6843 to https://www.bhatarapro.com/what-is-dashboard/
+14:05:01	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6714
+14:05:01	Warning: 	File has moved from https://www.bhatarapro.com/?p=6714 to https://www.bhatarapro.com/what-is-power-bi/
+14:05:01	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=2128
+14:05:01	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=2128 to https://www.bhatarapro.com/en/server/server-dell-r660/
+14:05:01	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=2129
+14:05:01	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=2129 to https://www.bhatarapro.com/en/data_storage/data-storage-item-1/
+14:05:01	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=2127
+14:05:01	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=2127 to https://www.bhatarapro.com/en/network/cisco-network-catalyst-9400/
+14:05:01	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=2126
+14:05:01	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=2126 to https://www.bhatarapro.com/en/firewall/firewall-1-abc/
+14:05:01	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1119
+14:05:01	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1119 to https://www.bhatarapro.com/en/desktop/hp-probook-440-g10-14-inch/
+14:05:01	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1601
+14:05:01	Warning: 	File has moved from https://www.bhatarapro.com/?p=1601 to https://www.bhatarapro.com/activity/dynamics-365-bc/
+14:05:13	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1599
+14:05:13	Warning: 	File has moved from https://www.bhatarapro.com/?p=1599 to https://www.bhatarapro.com/activity/seminar-d365-scm-22-mar-24/
+14:05:13	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1595
+14:05:13	Warning: 	File has moved from https://www.bhatarapro.com/?p=1595 to https://www.bhatarapro.com/activity/microsoft-365-copilot-will-help-you-improve-your-supply-chain-amp-operation/
+14:05:13	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1597
+14:05:13	Warning: 	File has moved from https://www.bhatarapro.com/?p=1597 to https://www.bhatarapro.com/activity/enhance-your-business-with-microsoft-dynamics-365-bc/
+14:05:13	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1304
+14:05:13	Warning: 	File has moved from https://www.bhatarapro.com/?p=1304 to https://www.bhatarapro.com/activity/seminar-d365-bc-jump-29-aug-23/
+14:05:13	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1403
+14:05:13	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1403 to https://www.bhatarapro.com/en/careers/application-consultant-manager-microsoft-dynamics-365-hr-hr-focus/
+14:05:14	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1404
+14:05:14	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1404 to https://www.bhatarapro.com/en/careers/application-consultant-microsoft-dynamics-365-hr-hr-focus/
+14:05:14	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1405
+14:05:14	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1405 to https://www.bhatarapro.com/en/careers/application-consultant-manager-microsoft-dynamics-365-fo-production/
+14:05:14	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1066
+14:05:14	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1066 to https://www.bhatarapro.com/en/careers/application-consultant-microsoft-dynamics-365-fo-bc-finance-production-retail-service/
+14:05:14	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1408
+14:05:14	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1408 to https://www.bhatarapro.com/en/careers/application-database-engineer-senior-assistant-manager/
+14:05:14	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1409
+14:05:14	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1409 to https://www.bhatarapro.com/en/careers/system-cloud-engineer-asst-manager-cloud-network-security/
+14:05:14	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1410
+14:05:14	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1410 to https://www.bhatarapro.com/en/careers/system-cloud-engineer-cloud-network-security/
+14:05:14	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=300
+14:05:14	Warning: 	File has moved from https://www.bhatarapro.com/?p=300 to https://www.bhatarapro.com/careers/solutions-sales-supervisor-manager/
+14:05:17	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=309
+14:05:17	Warning: 	File has moved from https://www.bhatarapro.com/?p=309 to https://www.bhatarapro.com/careers/solutions-sales-supervisor-manager-2/
+14:05:19	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=298
+14:05:19	Warning: 	File has moved from https://www.bhatarapro.com/?p=298 to https://www.bhatarapro.com/careers/charm-inside-sales/
+14:05:22	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=396
+14:05:22	Warning: 	File has moved from https://www.bhatarapro.com/?p=396 to https://www.bhatarapro.com/careers/application-consultant-microsoft-dynamics-365-fo-bc-finance-production-retail-service-2/
+14:05:22	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6522
+14:05:22	Warning: 	File has moved from https://www.bhatarapro.com/?p=6522 to https://www.bhatarapro.com/what-is-microsoft-forms/
+14:05:23	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6887
+14:05:23	Warning: 	File has moved from https://www.bhatarapro.com/?p=6887 to https://www.bhatarapro.com/data-center/
+14:05:23	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1119
+14:05:23	Warning: 	File has moved from https://www.bhatarapro.com/?p=1119 to https://www.bhatarapro.com/desktop/hp-probook-440-g10-14-inch/
+14:05:28	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1388
+14:05:28	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1388 to https://www.bhatarapro.com/en/supply-chain-managementbuild-resilience-with-an-agile/
+14:05:29	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/เทรนดธรกจระดบ-global-ทจะทำให-บ/ (from https://www.bhatarapro.com/category/e-commerce/page/2/)
+14:05:29	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/4-คำถามสำคญเพอการกำหนด-data-storage/ (from https://www.bhatarapro.com/category/e-commerce/page/2/)
+14:05:29	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/ประโยชนของการยาย-application-ขน-cloud/ (from https://www.bhatarapro.com/category/e-commerce/page/2/)
+14:05:29	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6727
+14:05:29	Warning: 	File has moved from https://www.bhatarapro.com/?p=6727 to https://www.bhatarapro.com/what-is-erp/
+14:05:30	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/dynamic-365-business-centralเหมาะกบธรกจแบบไหน/ (from https://www.bhatarapro.com/category/microsoft-dynamics-365/page/2/)
+14:05:30	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6876
+14:05:30	Warning: 	File has moved from https://www.bhatarapro.com/?p=6876 to https://www.bhatarapro.com/what-is-esg/
+14:05:30	Error: 	"Not Found" (404) at link https://www.bhatarapro.com/en/activity/feed/ (from https://www.bhatarapro.com/en/activity/?feed=rss2)
+14:05:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6386
+14:05:31	Warning: 	File has moved from https://www.bhatarapro.com/?p=6386 to https://www.bhatarapro.com/bpc-greeting-jan-25/
+14:05:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=5883
+14:05:31	Warning: 	File has moved from https://www.bhatarapro.com/?p=5883 to https://www.bhatarapro.com/bpc-greeting-2022/
+14:05:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=5880
+14:05:31	Warning: 	File has moved from https://www.bhatarapro.com/?p=5880 to https://www.bhatarapro.com/bpc-greeting-2019-2021/
+14:05:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=5874
+14:05:31	Warning: 	File has moved from https://www.bhatarapro.com/?p=5874 to https://www.bhatarapro.com/bpc-greeting-2023-2/
+14:05:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6237
+14:05:31	Warning: 	File has moved from https://www.bhatarapro.com/?p=6237 to https://www.bhatarapro.com/microsoft-dynamics-365-finance-and-operations/
+14:05:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=6088
+14:05:31	Warning: 	File has moved from https://www.bhatarapro.com/?p=6088 to https://www.bhatarapro.com/microsoft-copilot-in-dynamics-365/
+14:05:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=5388
+14:05:31	Warning: 	File has moved from https://www.bhatarapro.com/?p=5388 to https://www.bhatarapro.com/bpc-greeting-jan-june-24/
+14:05:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=5528
+14:05:31	Warning: 	File has moved from https://www.bhatarapro.com/?p=5528 to https://www.bhatarapro.com/cyber-attack-scenario/
+14:05:31	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/การปรบตวเขาส-mass-personalized-ดวย-microsoft-dynamics-365/ (from https://www.bhatarapro.com/author/developer/)
+14:05:31	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/5-เทคโนโลยีที่ต้องมี-ก่อ/ (from https://www.bhatarapro.com/author/developer/)
+14:05:31	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/ทำไมตองจดการ-supply-chain/ (from https://www.bhatarapro.com/author/developer/)
+14:05:31	Error: 	"Error when decompressing" (-1) at link https://www.bhatarapro.com/พร้อมไหม-กับการ-implementmicrosoft-navision-หรือ-micros/ (from https://www.bhatarapro.com/author/developer/)
+14:05:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1394
+14:05:31	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1394 to https://www.bhatarapro.com/en/careers/solutions-sales-supervisor-manager-2/
+14:05:31	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1402
+14:05:31	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1402 to https://www.bhatarapro.com/en/careers/charm-inside-sales/
+14:05:32	Warning: 	Moved Permanently for https://www.bhatarapro.com/en/?p=1406
+14:05:32	Warning: 	File has moved from https://www.bhatarapro.com/en/?p=1406 to https://www.bhatarapro.com/en/careers/application-consultant-microsoft-dynamics-365-fo-bc-finance-production-retail-service-2/
+14:05:32	Warning: 	Moved Permanently for https://www.bhatarapro.com/?p=1290
+14:05:32	Warning: 	File has moved from https://www.bhatarapro.com/?p=1290 to https://www.bhatarapro.com/supply-chain-managementbuild-resilience-with-an-agile/
+
+HTTrack Website Copier/3.49-2 mirror complete in 28 minutes 28 seconds : 1986 links scanned, 1722 files written (149599232 bytes overall) [88243659 bytes received at 51664 bytes/sec], 84507265 bytes transferred using HTTP compression in 1059 files, ratio 21%
+(67 errors, 392 warnings, 0 messages)

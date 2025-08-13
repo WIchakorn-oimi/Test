@@ -1,0 +1,214 @@
+.banner-container {
+    height: 40em;
+}
+
+.banner-container .swiper {
+    width: 100%;
+}
+
+.banner-container .swiper-slide {
+    /*opacity: 0.4;*/
+    /*overflow: hidden;*/
+    transition: .7s;
+}
+
+.banner-container .swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-container .swiper-slide:not(.swiper-slide-active) {
+    height: 76.1%;
+}
+
+.banner-container .swiper-slide {
+    width: 44.3%;
+}
+
+.banner-container .swiper-container-horizontal {
+    height: 100%;
+}
+
+.banner-container .swiper-slide-active {
+    opacity: 1;
+    z-index: 1;
+    transform: scale(1.01);
+}
+
+.banner-container .swiper-wrapper {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 85.5%;
+}
+
+.banner-container .swiper-button-next,
+.banner-container .swiper-button-prev {
+    display: none;
+}
+
+.banner-container .swiper-slide-active,
+.banner-container .swiper-slide-active {
+    position: relative;
+}
+
+.banner-container .swiper-slide-active .next-button,
+.banner-container .swiper-slide-active .prev-button {
+    content: '';
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    background-color: var(--e-n-carousel-arrow-normal-color,hsla(0,0%,93.3%,.9));
+    background-image: url(../images/btn_arr.svg);
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-position: left center;
+    border-radius: 0px 44px 44px 0px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.banner-container .swiper-slide-active .next-button:hover,
+.banner-container .swiper-slide-active .prev-button:hover {
+    background-color: var(--e-global-color-secondary);
+}
+
+.banner-container .swiper-slide-active .prev-button {
+    transform: rotateY(-180deg) translateY(-50%);
+    left: -45px;
+}
+
+.banner-container .swiper-pagination {
+    display: none;
+}
+
+@media screen and (max-width: 1860px) {
+    .banner-container {
+        height: 35em;
+    }
+
+    .banner-container .swiper-slide {
+        width: 55%;
+    }
+}
+
+@media screen and (max-width: 1500px) {
+    .banner-container .swiper-slide {
+        width: 60%;
+    }
+}
+
+
+@media screen and (max-width: 1200px) {
+    .banner-container .swiper-slide {
+        width: 60%;
+    }
+
+    .banner-container {
+        height: 30em;
+    }
+}
+
+
+@media screen and (max-width: 960px) {
+    .banner-container .swiper-slide {
+        width: 70%;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .banner-container .swiper-slide {
+        width: 80%;
+    }
+
+    .banner-container {
+        height: 30em;
+    }
+
+    .banner-container .swiper-slide-active .next-button,
+    .banner-container .swiper-slide-active .prev-button {
+        display: none;
+    }
+
+    .banner-container .swiper-wrapper {
+        height: 80%;
+    }
+
+    .banner-container .swiper-pagination {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 2px;
+        margin-top: 2.5em;
+    }
+
+    .banner-container .swiper-pagination > span {
+        width: 35.99px;
+        border: 3px;
+        background: #D3D3D3;
+    }
+
+    .banner-container .swiper-pagination > span {
+        width: 35.99px;
+        height: 3px;
+        background: #D3D3D3;
+        border-radius: 3px;
+        margin: 0 .5em;
+    }
+
+    .banner-container .swiper-pagination > span.swiper-pagination-bullet-active {
+        background: #57D9A3;
+    }
+
+    .banner-container .swiper-slide:not(.swiper-slide-active) {
+        height: 70%;
+    }
+}
+
+@media screen and (max-width: 625px) {
+    .banner-container .swiper-slide {
+        width: 90%;
+    }
+}
+
+@media screen and (max-width: 525px) {
+    .banner-container {
+        height: 18em;
+    }
+
+    .banner-container .swiper-container-horizontal {
+        height: 100%;
+    }
+
+    .banner-container .swiper-wrapper {
+        height: 79%;
+    }
+
+    .banner-container .swiper-pagination {
+        margin-top: 2.7em;
+    }
+
+    .banner-container .swiper-pagination > span {
+        margin: 0 .5em;
+    }
+
+    .banner-container .swiper-pagination > span:first-child {
+        margin-left: unset;
+    }
+
+    .banner-container .swiper-pagination > span:last-child {
+        margin-right: unset;
+    }
+
+    .banner-container .swiper-wrapper {
+        height: 78%;
+    }
+
+    .banner-container .swiper-slide {
+        width: 82%;
+    }
+}
